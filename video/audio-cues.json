@@ -1,0 +1,656 @@
+[
+ {
+  "clip": "office-talk-b",
+  "wav": "assets/audio/office-talk-b.wav",
+  "src": "screenshots/2024/videos/important-use-it.mp4",
+  "srcStart": 15.5,
+  "duration": 12.5,
+  "dstStart": 39.5,
+  "gainDb": 0,
+  "note": "2a SOUND - founder: 'that's what proves the company will make it'"
+ },
+ {
+  "clip": "stage-chosen-b",
+  "wav": "assets/audio/stage-chosen-b.wav",
+  "src": "screenshots/2024/videos/WhatsApp Video 2026-09-23 at 17.23.29.mp4",
+  "srcStart": 20.5,
+  "duration": 6,
+  "dstStart": 52,
+  "gainDb": -2,
+  "note": "2b SOUND - speaker on stage: 'you wake up every day because you love working at MRKOON'"
+ },
+ {
+  "clip": "first-auction-a",
+  "wav": "assets/audio/first-auction-a.wav",
+  "src": "screenshots/2024/videos/first auction 2024.mp4",
+  "srcStart": 38,
+  "duration": 6,
+  "dstStart": 58,
+  "gainDb": 0,
+  "note": "2c SOUND window 1 - 'that's it... seconds left'"
+ },
+ {
+  "clip": "first-auction-b",
+  "wav": "assets/audio/first-auction-b.wav",
+  "src": "screenshots/2024/videos/first auction 2024.mp4",
+  "srcStart": 88,
+  "duration": 6,
+  "dstStart": 64,
+  "gainDb": -6,
+  "note": "2c SOUND window 2 - excitement, no subtitle"
+ },
+ {
+  "clip": "first-inspection",
+  "wav": "assets/audio/first-inspection.wav",
+  "src": "screenshots/2025/videos/first inspection.mp4",
+  "srcStart": 0,
+  "duration": 8,
+  "dstStart": 124.7,
+  "gainDb": -4,
+  "note": "3c SOUND - ambience + 'the first inspection request'"
+ },
+ {
+  "clip": "summit-panel-b",
+  "wav": "assets/audio/summit-panel-b.wav",
+  "src": "screenshots/2026/videos/WhatsApp Video 2026-10-27 at 13.04.08.mp4",
+  "srcStart": 43,
+  "duration": 7.5,
+  "dstStart": 234.5,
+  "gainDb": 0,
+  "note": "4f SOUND - founder: 'today... more than 6,500 companies'"
+ },
+ {
+  "clip": "office-sign",
+  "wav": "assets/audio/office-sign.wav",
+  "src": "screenshots/2026/videos/WhatsApp Video 2026-12-03 at 23.38.25.mp4",
+  "srcStart": 0,
+  "duration": 3.32,
+  "dstStart": 246.5,
+  "gainDb": -14,
+  "note": "4g ambient"
+ },
+ {
+  "clip": "shark-handshake",
+  "wav": "assets/audio/shark-handshake.wav",
+  "src": "mrkoon data/shaking-seen-shark-tank.mp4",
+  "srcStart": 6,
+  "duration": 7,
+  "dstStart": 20.5,
+  "gainDb": -7,
+  "note": "0c SOUND - studio applause under the handshake"
+ },
+ {
+  "clip": "cofounder-turning",
+  "wav": "assets/audio/cofounder-turning.wav",
+  "src": "mrkoon data/co-founder-speach-18-month-after-launch.mp4",
+  "srcStart": 96,
+  "duration": 8.2,
+  "dstStart": 92.1,
+  "gainDb": 0,
+  "note": "3a2 SOUND - half an hour was a turning point"
+ },
+ {
+  "clip": "cofounder-6000",
+  "wav": "assets/audio/cofounder-6000.wav",
+  "src": "mrkoon data/co-founder-speach-18-month-after-launch.mp4",
+  "srcStart": 114,
+  "duration": 8.9,
+  "dstStart": 100.3,
+  "gainDb": 0,
+  "note": "3a2 SOUND - more than 6,000 traders"
+ },
+ {
+  "clip": "launch-countdown",
+  "wav": "assets/audio/launch-countdown.wav",
+  "src": "mrkoon data/launch-website-2025.MOV",
+  "srcStart": 9,
+  "duration": 3,
+  "dstStart": 115.2,
+  "gainDb": -3,
+  "note": "3b2 SOUND - three two one"
+ },
+ {
+  "clip": "launch-cheer",
+  "wav": "assets/audio/launch-cheer.wav",
+  "src": "mrkoon data/launch-website-2025.MOV",
+  "srcStart": 15.5,
+  "duration": 6.5,
+  "dstStart": 118.2,
+  "gainDb": -7,
+  "note": "3b2 SOUND - site loads, team cheers"
+ },
+ {
+  "clip": "mega-capacity",
+  "wav": "assets/audio/mega-capacity.wav",
+  "src": "mrkoon data/mega-project.mp4",
+  "srcStart": 29,
+  "duration": 8.9,
+  "dstStart": 207.5,
+  "gainDb": -1,
+  "note": "4c SOUND - Ahmed on site in Yanbu"
+ },
+ {
+  "clip": "what-is-mrkoon",
+  "wav": "assets/audio/what-is-mrkoon.wav",
+  "src": "mrkoon data/important-what-is-mkroon.mp4",
+  "srcStart": 14.4,
+  "duration": 8.1,
+  "dstStart": 283.1,
+  "gainDb": -1,
+  "note": "6a2 SOUND - that is why we built MRKOON"
+ },
+ {
+  "clip": "ping",
+  "synth": "ping",
+  "duration": 0.5,
+  "dstStart": 184.5,
+  "gainDb": -16,
+  "note": "4a->4b notification ping (synth)"
+ },
+ {
+  "clip": "tick",
+  "synth": "tick",
+  "duration": 8,
+  "dstStart": 216.8,
+  "gainDb": -20,
+  "note": "4d countdown tick 1 Hz (synth)"
+ },
+ {
+  "clip": "noise",
+  "synth": "noise",
+  "duration": 14,
+  "dstStart": 0,
+  "gainDb": -5,
+  "note": "cold open rising noise bed + drone, hard stop at 14.0"
+ },
+ {
+  "clip": "vo-open-problem",
+  "wav": "assets/audio/vo/01-open-problem.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 11.77,
+  "dstStart": 1.0,
+  "gainDb": 0,
+  "note": "VO: Scrap piles up for months. Ten million tons, sitting still. Nobody knows the real price — the same lot can sell for six times more. Deals go through middlemen. And who do you trust with the cash?"
+ },
+ {
+  "clip": "vo-open-mark",
+  "wav": "assets/audio/vo/02-open-mark.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 0.99,
+  "dstStart": 15.3,
+  "gainDb": 0,
+  "note": "VO: This is MRKOON."
+ },
+ {
+  "clip": "vo-open-shark",
+  "wav": "assets/audio/vo/03-open-shark.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.38,
+  "dstStart": 17.7,
+  "gainDb": 0,
+  "note": "VO: We started on Shark Tank Egypt, February twenty twenty-four."
+ },
+ {
+  "clip": "vo-open-deal",
+  "wav": "assets/audio/vo/04-open-deal.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.3,
+  "dstStart": 23.0,
+  "gainDb": 0,
+  "note": "VO: Five sharks. One handshake. And a deal."
+ },
+ {
+  "clip": "vo-then",
+  "wav": "assets/audio/vo/05-then.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.35,
+  "dstStart": 28.2,
+  "gainDb": 0,
+  "note": "VO: In twenty twenty-four, MRKOON was an online auction for scrap and surplus."
+ },
+ {
+  "clip": "vo-now",
+  "wav": "assets/audio/vo/06-now.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.08,
+  "dstStart": 33.2,
+  "gainDb": 0,
+  "note": "VO: Today: a full scrap-management ERP, for every seller and buyer."
+ },
+ {
+  "clip": "vo-y2024",
+  "wav": "assets/audio/vo/07-y2024.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 1.08,
+  "dstStart": 37.7,
+  "gainDb": 0,
+  "note": "VO: Twenty twenty-four."
+ },
+ {
+  "clip": "vo-first-auction",
+  "wav": "assets/audio/vo/08-first-auction.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 5.76,
+  "dstStart": 64.2,
+  "gainDb": 0,
+  "note": "VO: Our first auction. Laptops, one phone, everyone around a table — waiting for the last second."
+ },
+ {
+  "clip": "vo-first-website",
+  "wav": "assets/audio/vo/09-first-website.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.61,
+  "dstStart": 70.7,
+  "gainDb": 0,
+  "note": "VO: Our first website, and our first auctions. Built from zero, live within months."
+ },
+ {
+  "clip": "vo-board-2024",
+  "wav": "assets/audio/vo/10-board-2024.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 5.83,
+  "dstStart": 75.8,
+  "gainDb": 0,
+  "note": "VO: By year end: over three thousand buyers, eight hundred fifty sellers, two hundred forty auctions."
+ },
+ {
+  "clip": "vo-forbes",
+  "wav": "assets/audio/vo/11-forbes.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.35,
+  "dstStart": 82.3,
+  "gainDb": 0,
+  "note": "VO: Forbes Middle East put our founder on its thirty under thirty."
+ },
+ {
+  "clip": "vo-y2025",
+  "wav": "assets/audio/vo/12-y2025.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 1.16,
+  "dstStart": 86.3,
+  "gainDb": 0,
+  "note": "VO: Twenty twenty-five."
+ },
+ {
+  "clip": "vo-aventures",
+  "wav": "assets/audio/vo/13-aventures.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.25,
+  "dstStart": 87.6,
+  "gainDb": 0,
+  "note": "VO: A Ventures invests again — twenty times growth since its first investment."
+ },
+ {
+  "clip": "vo-payouts",
+  "wav": "assets/audio/vo/14-payouts.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.9,
+  "dstStart": 109.5,
+  "gainDb": 0,
+  "note": "VO: Every bid, every payout, tracked in one place. Over two thousand payouts this year."
+ },
+ {
+  "clip": "vo-new-website",
+  "wav": "assets/audio/vo/15-new-website.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.9,
+  "dstStart": 120.7,
+  "gainDb": 0,
+  "note": "VO: The new website goes live. Everyone in one room."
+ },
+ {
+  "clip": "vo-inspection",
+  "wav": "assets/audio/vo/16-inspection.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.43,
+  "dstStart": 124.9,
+  "gainDb": 0,
+  "note": "VO: The first inspection. A buyer checks the lot before bidding."
+ },
+ {
+  "clip": "vo-app-pop",
+  "wav": "assets/audio/vo/17-app-pop.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.23,
+  "dstStart": 133.0,
+  "gainDb": 0,
+  "note": "VO: September twenty twenty-five. MRKOON, in your pocket."
+ },
+ {
+  "clip": "vo-app-highlights",
+  "wav": "assets/audio/vo/18-app-highlights.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 6.76,
+  "dstStart": 137.7,
+  "gainDb": 0,
+  "note": "VO: Browse, bid and pay in seconds. The whole market, from any yard. Live bidding — and an alert the moment you're outbid."
+ },
+ {
+  "clip": "vo-app-stores",
+  "wav": "assets/audio/vo/19-app-stores.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 6.5,
+  "dstStart": 145.7,
+  "gainDb": 0,
+  "note": "VO: On both stores — the App Store and Google Play, five thousand-plus downloads. One market. Every pocket."
+ },
+ {
+  "clip": "vo-board-2025",
+  "wav": "assets/audio/vo/20-board-2025.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.47,
+  "dstStart": 153.2,
+  "gainDb": 0,
+  "note": "VO: Fourteen thousand tons found a buyer this year. Twenty-one thousand since launch."
+ },
+ {
+  "clip": "vo-y2026",
+  "wav": "assets/audio/vo/21-y2026.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.48,
+  "dstStart": 158.9,
+  "gainDb": 0,
+  "note": "VO: Twenty twenty-six. The app, and the sellers."
+ },
+ {
+  "clip": "vo-highlights-2026",
+  "wav": "assets/audio/vo/22-highlights-2026.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 5.16,
+  "dstStart": 162.6,
+  "gainDb": 0,
+  "note": "VO: Everything moves into the app. Sellers get their own home. And Saudi Arabia goes live."
+ },
+ {
+  "clip": "vo-new-app",
+  "wav": "assets/audio/vo/23-new-app.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.07,
+  "dstStart": 168.3,
+  "gainDb": 0,
+  "note": "VO: A new design, built around the buyer."
+ },
+ {
+  "clip": "vo-website-2026",
+  "wav": "assets/audio/vo/24-website-2026.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.69,
+  "dstStart": 171.2,
+  "gainDb": 0,
+  "note": "VO: The website, rebuilt with it — open to everyone."
+ },
+ {
+  "clip": "vo-big-move",
+  "wav": "assets/audio/vo/25-big-move.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 9.04,
+  "dstStart": 174.9,
+  "gainDb": 0,
+  "note": "VO: September twenty twenty-six. The app becomes the market. Every buyer, one app. Every bid, every alert, every payout — in the app, from your mobile."
+ },
+ {
+  "clip": "vo-expo",
+  "wav": "assets/audio/vo/26-expo.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 5.43,
+  "dstStart": 185.1,
+  "gainDb": 0,
+  "note": "VO: Egypt: over six thousand five hundred companies in the network. Egypt Infrastructure Expo."
+ },
+ {
+  "clip": "vo-people",
+  "wav": "assets/audio/vo/27-people.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.53,
+  "dstStart": 192.1,
+  "gainDb": 0,
+  "note": "VO: The people behind it: partners, mentors, investors — and a team of thirty-five."
+ },
+ {
+  "clip": "vo-ksa",
+  "wav": "assets/audio/vo/28-ksa.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 5.39,
+  "dstStart": 200.9,
+  "gainDb": 0,
+  "note": "VO: Saudi Arabia, live since early twenty twenty-six: fifteen hundred buyers in the first year."
+ },
+ {
+  "clip": "vo-live-auction",
+  "wav": "assets/audio/vo/29-live-auction.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 6.62,
+  "dstStart": 216.9,
+  "gainDb": 0,
+  "note": "VO: A live auction, in its final thirty seconds. Every bid in the last minute adds time — so nobody can snipe it."
+ },
+ {
+  "clip": "vo-seller-portal",
+  "wav": "assets/audio/vo/30-seller-portal.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 7.66,
+  "dstStart": 224.9,
+  "gainDb": 0,
+  "note": "VO: February twenty twenty-six: the Seller Portal. The seller's own desk — every lot, every auction, every payout, in one place."
+ },
+ {
+  "clip": "vo-greenshift",
+  "wav": "assets/audio/vo/31-greenshift.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.89,
+  "dstStart": 242.3,
+  "gainDb": 0,
+  "note": "VO: Green Shift Summit, Cairo. Twelve green scale-ups graduate; MRKOON is one of them."
+ },
+ {
+  "clip": "vo-home",
+  "wav": "assets/audio/vo/32-home.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 0.53,
+  "dstStart": 248.0,
+  "gainDb": 0,
+  "note": "VO: Home."
+ },
+ {
+  "clip": "vo-board-2026",
+  "wav": "assets/audio/vo/33-board-2026.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 6.41,
+  "dstStart": 250.3,
+  "gainDb": 0,
+  "note": "VO: Twenty thousand tons this year. Thirty-five companies selling, up from fifteen. And now, two countries."
+ },
+ {
+  "clip": "vo-totals-tons",
+  "wav": "assets/audio/vo/34-totals-tons.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.26,
+  "dstStart": 258.5,
+  "gainDb": 0,
+  "note": "VO: Three years in: more than forty-three thousand tons of scrap found a new life."
+ },
+ {
+  "clip": "vo-totals-cars",
+  "wav": "assets/audio/vo/35-totals-cars.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.66,
+  "dstStart": 267.3,
+  "gainDb": 0,
+  "note": "VO: That is roughly five and a half thousand cars off the road, for a year."
+ },
+ {
+  "clip": "vo-y2027",
+  "wav": "assets/audio/vo/36-y2027.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 1.18,
+  "dstStart": 275.5,
+  "gainDb": 0,
+  "note": "VO: Twenty twenty-seven."
+ },
+ {
+  "clip": "vo-first-step",
+  "wav": "assets/audio/vo/37-first-step.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.24,
+  "dstStart": 279.3,
+  "gainDb": 0,
+  "note": "VO: Everyone knows MRKOON as an auction. That was step one."
+ },
+ {
+  "clip": "vo-one-button",
+  "wav": "assets/audio/vo/38-one-button.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 6.63,
+  "dstStart": 291.7,
+  "gainDb": 0,
+  "note": "VO: Every seller runs the whole scrap flow, AI in every step. One button starts it; the system does the rest."
+ },
+ {
+  "clip": "vo-cycle-1",
+  "wav": "assets/audio/vo/39-cycle-1.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.17,
+  "dstStart": 300.5,
+  "gainDb": 0,
+  "note": "VO: From the first photo, to the last payout."
+ },
+ {
+  "clip": "vo-cycle-2",
+  "wav": "assets/audio/vo/40-cycle-2.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.19,
+  "dstStart": 303.6,
+  "gainDb": 0,
+  "note": "VO: List. Price. Inspect. Call. Bid."
+ },
+ {
+  "clip": "vo-cycle-3",
+  "wav": "assets/audio/vo/41-cycle-3.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.4,
+  "dstStart": 306.6,
+  "gainDb": 0,
+  "note": "VO: Notify. Track. Weigh. Pay. Report."
+ },
+ {
+  "clip": "vo-cycle-4",
+  "wav": "assets/audio/vo/42-cycle-4.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 1.91,
+  "dstStart": 309.8,
+  "gainDb": 0,
+  "note": "VO: The full cycle. One platform."
+ },
+ {
+  "clip": "vo-new-shape",
+  "wav": "assets/audio/vo/43-new-shape.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.14,
+  "dstStart": 313.5,
+  "gainDb": 0,
+  "note": "VO: New year, new shape: a full business."
+ },
+ {
+  "clip": "vo-digitized",
+  "wav": "assets/audio/vo/44-digitized.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.1,
+  "dstStart": 316.9,
+  "gainDb": 0,
+  "note": "VO: From the warehouse gate to the recycler's scale. Every ton, digitised."
+ },
+ {
+  "clip": "vo-recap-2024",
+  "wav": "assets/audio/vo/45-recap-2024.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 3.01,
+  "dstStart": 322.1,
+  "gainDb": 0,
+  "note": "VO: Twenty twenty-four: an online auction intermediary."
+ },
+ {
+  "clip": "vo-recap-2027",
+  "wav": "assets/audio/vo/46-recap-2027.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 4.6,
+  "dstStart": 325.6,
+  "gainDb": 0,
+  "note": "VO: Now: a full scrap-management ERP — ambitious, and already being built."
+ },
+ {
+  "clip": "vo-today",
+  "wav": "assets/audio/vo/47-today.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 6.15,
+  "dstStart": 331.0,
+  "gainDb": 0,
+  "note": "VO: Today: a new website for companies and traders. Egypt and Saudi Arabia, in Arabic and English."
+ },
+ {
+  "clip": "vo-url",
+  "wav": "assets/audio/vo/48-url.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 1.29,
+  "dstStart": 338.5,
+  "gainDb": 0,
+  "note": "VO: mrkoonapp.com"
+ },
+ {
+  "clip": "vo-close",
+  "wav": "assets/audio/vo/49-close.wav",
+  "src": "voiceover.json (TTS narrator)",
+  "srcStart": 0,
+  "duration": 2.44,
+  "dstStart": 347.3,
+  "gainDb": 0,
+  "note": "VO: MRKOON. Digitising scrap, end to end."
+ }
+]

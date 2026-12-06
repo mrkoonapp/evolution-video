@@ -1,0 +1,9 @@
+# narrator voice-over (Kokoro TTS on Apple Silicon): python3 -m venv venv && venv/bin/pip install -r requirements-vo.txt
+# also: brew install espeak-ng  (fallback phonemiser for out-of-dictionary words)
+mlx-audio
+misaki
+num2words
+spacy
+soundfile
+phonemizer-fork
+espeakng-loader

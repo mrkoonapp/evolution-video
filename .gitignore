@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+# rendered output (rebuild with: cd video && node render.js --workers 4 && bash mux-audio.sh ...)
+video/frames/
+video/*.mp4
+/*.mp4
+video/*.log
+video/stills/
+video/mux-tmp.mp4
+# raw source videos over GitHub's 100 MB limit (kept on the shared drive, see HANDOFF.md)
+mrkoon data/mega-project.mp4
+mrkoon data/operations.mp4
+mrkoon data/co-founder-speach-18-month-after-launch.mp4
+screenshots/2026/app/website.mov
+# local tooling
+node_modules/
+.venv/
+venv/
+__pycache__/

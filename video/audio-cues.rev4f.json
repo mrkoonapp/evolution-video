@@ -1,0 +1,166 @@
+[
+ {
+  "clip": "office-talk-b",
+  "wav": "assets/audio/office-talk-b.wav",
+  "src": "screenshots/2024/videos/important-use-it.mp4",
+  "srcStart": 15.5,
+  "duration": 12.5,
+  "dstStart": 39.5,
+  "gainDb": 0,
+  "note": "2a SOUND - founder: 'that's what proves the company will make it'"
+ },
+ {
+  "clip": "stage-chosen-b",
+  "wav": "assets/audio/stage-chosen-b.wav",
+  "src": "screenshots/2024/videos/WhatsApp Video 2026-09-23 at 17.23.29.mp4",
+  "srcStart": 20.5,
+  "duration": 6,
+  "dstStart": 52,
+  "gainDb": -2,
+  "note": "2b SOUND - speaker on stage: 'you wake up every day because you love working at MRKOON'"
+ },
+ {
+  "clip": "first-auction-a",
+  "wav": "assets/audio/first-auction-a.wav",
+  "src": "screenshots/2024/videos/first auction 2024.mp4",
+  "srcStart": 38,
+  "duration": 6,
+  "dstStart": 58,
+  "gainDb": 0,
+  "note": "2c SOUND window 1 - 'that's it... seconds left'"
+ },
+ {
+  "clip": "first-auction-b",
+  "wav": "assets/audio/first-auction-b.wav",
+  "src": "screenshots/2024/videos/first auction 2024.mp4",
+  "srcStart": 88,
+  "duration": 6,
+  "dstStart": 64,
+  "gainDb": -1,
+  "note": "2c SOUND window 2 - excitement, no subtitle"
+ },
+ {
+  "clip": "first-inspection",
+  "wav": "assets/audio/first-inspection.wav",
+  "src": "screenshots/2025/videos/first inspection.mp4",
+  "srcStart": 0,
+  "duration": 8,
+  "dstStart": 124.7,
+  "gainDb": -3,
+  "note": "3c SOUND - ambience + 'the first inspection request'"
+ },
+ {
+  "clip": "summit-panel-b",
+  "wav": "assets/audio/summit-panel-b.wav",
+  "src": "screenshots/2026/videos/WhatsApp Video 2026-10-27 at 13.04.08.mp4",
+  "srcStart": 43,
+  "duration": 7.5,
+  "dstStart": 234.5,
+  "gainDb": 0,
+  "note": "4f SOUND - founder: 'today... more than 6,500 companies'"
+ },
+ {
+  "clip": "office-sign",
+  "wav": "assets/audio/office-sign.wav",
+  "src": "screenshots/2026/videos/WhatsApp Video 2026-12-03 at 23.38.25.mp4",
+  "srcStart": 0,
+  "duration": 3.32,
+  "dstStart": 246.5,
+  "gainDb": -12,
+  "note": "4g ambient"
+ },
+ {
+  "clip": "shark-handshake",
+  "wav": "assets/audio/shark-handshake.wav",
+  "src": "mrkoon data/shaking-seen-shark-tank.mp4",
+  "srcStart": 6,
+  "duration": 7,
+  "dstStart": 20.5,
+  "gainDb": -7,
+  "note": "0c SOUND - studio applause under the handshake"
+ },
+ {
+  "clip": "cofounder-turning",
+  "wav": "assets/audio/cofounder-turning.wav",
+  "src": "mrkoon data/co-founder-speach-18-month-after-launch.mp4",
+  "srcStart": 96,
+  "duration": 8.2,
+  "dstStart": 92.1,
+  "gainDb": 0,
+  "note": "3a2 SOUND - half an hour was a turning point"
+ },
+ {
+  "clip": "cofounder-6000",
+  "wav": "assets/audio/cofounder-6000.wav",
+  "src": "mrkoon data/co-founder-speach-18-month-after-launch.mp4",
+  "srcStart": 114,
+  "duration": 8.9,
+  "dstStart": 100.3,
+  "gainDb": 0,
+  "note": "3a2 SOUND - more than 6,000 traders"
+ },
+ {
+  "clip": "launch-countdown",
+  "wav": "assets/audio/launch-countdown.wav",
+  "src": "mrkoon data/launch-website-2025.MOV",
+  "srcStart": 9,
+  "duration": 3,
+  "dstStart": 115.2,
+  "gainDb": -3,
+  "note": "3b2 SOUND - three two one"
+ },
+ {
+  "clip": "launch-cheer",
+  "wav": "assets/audio/launch-cheer.wav",
+  "src": "mrkoon data/launch-website-2025.MOV",
+  "srcStart": 15.5,
+  "duration": 6.5,
+  "dstStart": 118.2,
+  "gainDb": -3,
+  "note": "3b2 SOUND - site loads, team cheers"
+ },
+ {
+  "clip": "mega-capacity",
+  "wav": "assets/audio/mega-capacity.wav",
+  "src": "mrkoon data/mega-project.mp4",
+  "srcStart": 29,
+  "duration": 8.9,
+  "dstStart": 207.5,
+  "gainDb": -1,
+  "note": "4c SOUND - Ahmed on site in Yanbu"
+ },
+ {
+  "clip": "what-is-mrkoon",
+  "wav": "assets/audio/what-is-mrkoon.wav",
+  "src": "mrkoon data/important-what-is-mkroon.mp4",
+  "srcStart": 14.4,
+  "duration": 8.1,
+  "dstStart": 283.1,
+  "gainDb": -1,
+  "note": "6a2 SOUND - that is why we built MRKOON"
+ },
+ {
+  "clip": "ping",
+  "synth": "ping",
+  "duration": 0.5,
+  "dstStart": 184.5,
+  "gainDb": -16,
+  "note": "4a->4b notification ping (synth)"
+ },
+ {
+  "clip": "tick",
+  "synth": "tick",
+  "duration": 8,
+  "dstStart": 216.8,
+  "gainDb": -20,
+  "note": "4d countdown tick 1 Hz (synth)"
+ },
+ {
+  "clip": "noise",
+  "synth": "noise",
+  "duration": 14,
+  "dstStart": 0,
+  "gainDb": 0,
+  "note": "cold open rising noise bed + drone, hard stop at 14.0"
+ }
+]

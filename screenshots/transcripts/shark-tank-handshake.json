@@ -1,0 +1,33 @@
+{
+ "text": " مبروك",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 12.74,
+   "end": 14.14,
+   "text": " مبروك",
+   "tokens": [
+    50365,
+    3714,
+    26890,
+    2407,
+    4117,
+    50465
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.7060339110238212,
+   "compression_ratio": 0.5263157894736842,
+   "no_speech_prob": 1.4654040481065778e-10,
+   "words": [
+    {
+     "word": " مبروك",
+     "start": 12.74,
+     "end": 14.14,
+     "probability": 0.74853515625
+    }
+   ]
+  }
+ ],
+ "language": "ar"
+}

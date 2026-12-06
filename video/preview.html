@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MRKOON evolution — scrubber</title>
+<style>
+  body{margin:0;background:#111;color:#ddd;font:14px Inter,system-ui,sans-serif}
+  #wrap{width:960px;height:540px;overflow:hidden;margin:16px auto 8px;border:1px solid #333}
+  iframe{width:1920px;height:1080px;border:0;transform:scale(.5);transform-origin:0 0}
+  #ctl{width:960px;margin:0 auto;display:flex;gap:12px;align-items:center}
+  input[type=range]{flex:1}
+  button{background:#222;color:#ddd;border:1px solid #444;padding:6px 12px;border-radius:6px;cursor:pointer}
+  #scenes{width:960px;margin:8px auto;display:flex;gap:6px;flex-wrap:wrap}
+  #scenes button{font-size:12px}
+</style></head>
+<body>
+<div id="wrap"><iframe id="f" src="index.html"></iframe></div>
+<div id="ctl"><button id="play">Play</button><input id="r" type="range" min="0" max="210000" step="33" value="0"><span id="t">0.0s</span></div>
+<div id="scenes"></div>
+<script>
+  const f = document.getElementById('f'), r = document.getElementById('r'), tt = document.getElementById('t');
+  let playing = false, last = 0, cur = 0;
+  function seek(t){ cur = t; r.value = t; tt.textContent = (t/1000).toFixed(1)+'s'; f.contentWindow.seek && f.contentWindow.seek(t); }
+  r.oninput = () => seek(parseFloat(r.value));
+  f.onload = () => { const tl = f.contentWindow.TIMELINE; r.max = tl.total;
+    tl.scenes.forEach(s => { const b = document.createElement('button'); b.textContent = `${s.id} ${(s.start/1000).toFixed(0)}s`; b.onclick = () => seek(s.start); document.getElementById('scenes').appendChild(b); }); };
+  document.getElementById('play').onclick = () => { playing = !playing; last = performance.now(); document.getElementById('play').textContent = playing ? 'Pause' : 'Play'; if (playing) requestAnimationFrame(tick); };
+  function tick(now){ if(!playing) return; cur += now - last; last = now; if (cur > parseFloat(r.max)) { cur = 0; } seek(cur); requestAnimationFrame(tick); }
+  document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') seek(cur + (e.shiftKey ? 5000 : 500)); if (e.key === 'ArrowLeft') seek(Math.max(0, cur - (e.shiftKey ? 5000 : 500))); if (e.key === ' ') { e.preventDefault(); document.getElementById('play').click(); } });
+</script>
+</body></html>

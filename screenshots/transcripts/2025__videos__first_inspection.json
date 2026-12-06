@@ -1,0 +1,66 @@
+{
+ "text": " مستمد؟ اه اول طلب مع اينا",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.0,
+   "text": " مستمد؟",
+   "tokens": [
+    50365,
+    3714,
+    14851,
+    2304,
+    3215,
+    22807,
+    50465
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.8052115873856978,
+   "compression_ratio": 0.9,
+   "no_speech_prob": 3.528175807065992e-10
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.0,
+   "end": 4.0,
+   "text": " اه",
+   "tokens": [
+    50465,
+    1975,
+    3224,
+    50565
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.8052115873856978,
+   "compression_ratio": 0.9,
+   "no_speech_prob": 3.528175807065992e-10
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 4.0,
+   "end": 8.0,
+   "text": " اول طلب مع اينا",
+   "tokens": [
+    50565,
+    1975,
+    12610,
+    23032,
+    46152,
+    20449,
+    1975,
+    1829,
+    8315,
+    50765
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.8052115873856978,
+   "compression_ratio": 0.9,
+   "no_speech_prob": 3.528175807065992e-10
+  }
+ ],
+ "language": "ar"
+}

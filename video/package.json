@@ -1,0 +1,12 @@
+{
+  "name": "mrkoon-evolution-video",
+  "private": true,
+  "description": "MRKOON 2024-2027 evolution video: deterministic HTML/CSS/JS timeline rendered with Playwright + ffmpeg",
+  "scripts": {
+    "stills": "node render.js --stills 10,60,120",
+    "cues": "node render.js --cues",
+    "render": "node render.js --workers 4",
+    "mux": "bash mux-audio.sh MRKOON_Evolution_2024-2027_silent.mp4 MRKOON_Evolution_2024-2027.mp4"
+  },
+  "dependencies": { "playwright": "^1.50.0" }
+}
