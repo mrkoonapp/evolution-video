@@ -180,7 +180,7 @@ export const Y2026: React.FC = () => {
       <Scrim s={E0 + 3600} e={E1} dark din={400} dout={300} />
       {FEATS.map(([n, title, line], i) => {
         const s0 = E0 + 3600 + i * 1100, s1 = i < FEATS.length - 1 ? E0 + 3600 + (i + 1) * 1100 : E1;
-        return <Pop key={n} eyebrow={`${n} / 05`} title={title} line={line} s={s0} e={s1} y={300} hold={i < FEATS.length - 1} />;
+        return <Pop key={n} eyebrow={`${n} من 05`} title={title} line={line} s={s0} e={s1} y={300} hold={i < FEATS.length - 1} />;
       })}
       {/* 4f the summit (sound) */}
       <Clip slug="summit-panel-b" s={F0} e={F0 + FS} gain={0} push={1.1} fh={1070} />

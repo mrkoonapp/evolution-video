@@ -138,7 +138,7 @@ export const Film: React.FC = () => {
       {/* narrator */}
       {(vo as { id: string; t: number; src: string }[]).map((l) => (
         <Sequence key={l.id} name={`VO ${l.id}`} from={Math.round(l.t * fps)} layout="none">
-          <Audio src={staticFile(l.src)} />
+          <Audio src={staticFile(l.src)} volume={0.7} />
         </Sequence>
       ))}
       {/* synthesised sounds: noise bed under the cold open, a ping on the big move, the 30-second tick */}
