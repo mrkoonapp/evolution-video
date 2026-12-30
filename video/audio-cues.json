@@ -166,479 +166,479 @@
  {
   "clip": "vo-open-problem",
   "wav": "assets/audio/vo/01-open-problem.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 11.77,
+  "duration": 13.47,
   "dstStart": 1.0,
   "gainDb": 0,
-  "note": "VO: Scrap piles up for months. Ten million tons, sitting still. Nobody knows the real price — the same lot can sell for six times more. Deals go through middlemen. And who do you trust with the cash?"
+  "note": "VO: الخردة بتتكوّم شهور. 10 مليون طن واقفة. محدش عارف السعر الحقيقي، ونفس اللوط ممكن يتباع بست أضعاف. وسطاء في كل صفقة… وتأمن مين على الفلوس؟"
  },
  {
   "clip": "vo-open-mark",
   "wav": "assets/audio/vo/02-open-mark.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 0.99,
+  "duration": 1.04,
   "dstStart": 15.3,
   "gainDb": 0,
-  "note": "VO: This is MRKOON."
+  "note": "VO: ده مركون."
  },
  {
   "clip": "vo-open-shark",
   "wav": "assets/audio/vo/03-open-shark.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.38,
+  "duration": 3.89,
   "dstStart": 17.7,
   "gainDb": 0,
-  "note": "VO: We started on Shark Tank Egypt, February twenty twenty-four."
+  "note": "VO: بدأنا من شارك تانك مصر، في فبراير 2024."
  },
  {
   "clip": "vo-open-deal",
   "wav": "assets/audio/vo/04-open-deal.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.3,
+  "duration": 4.17,
   "dstStart": 23.0,
   "gainDb": 0,
-  "note": "VO: Five sharks. One handshake. And a deal."
+  "note": "VO: خمسة شاركس. سلامة إيد واحدة. وصفقة."
  },
  {
   "clip": "vo-then",
   "wav": "assets/audio/vo/05-then.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.35,
+  "duration": 4.76,
   "dstStart": 28.2,
   "gainDb": 0,
-  "note": "VO: In twenty twenty-four, MRKOON was an online auction for scrap and surplus."
+  "note": "VO: في 2024، مركون كان وسيط مزادات أونلاين للخردة."
  },
  {
   "clip": "vo-now",
   "wav": "assets/audio/vo/06-now.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.08,
+  "duration": 4.65,
   "dstStart": 33.2,
   "gainDb": 0,
-  "note": "VO: Today: a full scrap-management ERP, for every seller and buyer."
+  "note": "VO: النهارده، نظام ERP متكامل لإدارة الخردة، لكل بايع ومشتري."
  },
  {
   "clip": "vo-y2024",
   "wav": "assets/audio/vo/07-y2024.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 1.08,
+  "duration": 1.7,
   "dstStart": 37.7,
   "gainDb": 0,
-  "note": "VO: Twenty twenty-four."
+  "note": "VO: 2024."
  },
  {
   "clip": "vo-first-auction",
   "wav": "assets/audio/vo/08-first-auction.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 5.76,
+  "duration": 6.14,
   "dstStart": 64.2,
   "gainDb": 0,
-  "note": "VO: Our first auction. Laptops, one phone, everyone around a table — waiting for the last second."
+  "note": "VO: أول مزاد. لابتوبات وموبايل واحد، والكل حوالين ترابيزة، مستنيين آخر ثانية."
  },
  {
   "clip": "vo-first-website",
   "wav": "assets/audio/vo/09-first-website.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.61,
+  "duration": 4.78,
   "dstStart": 70.7,
   "gainDb": 0,
-  "note": "VO: Our first website, and our first auctions. Built from zero, live within months."
+  "note": "VO: أول موقع، وأول مزادات. من الصفر، واشتغل في شهور."
  },
  {
   "clip": "vo-board-2024",
   "wav": "assets/audio/vo/10-board-2024.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 5.83,
+  "duration": 6.23,
   "dstStart": 75.8,
   "gainDb": 0,
-  "note": "VO: By year end: over three thousand buyers, eight hundred fifty sellers, two hundred forty auctions."
+  "note": "VO: آخر السنة: فوق 3000 مشتري، 850 بايع، و240 مزاد."
  },
  {
   "clip": "vo-forbes",
   "wav": "assets/audio/vo/11-forbes.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.35,
+  "duration": 3.76,
   "dstStart": 82.3,
   "gainDb": 0,
-  "note": "VO: Forbes Middle East put our founder on its thirty under thirty."
+  "note": "VO: وفوربس الشرق الأوسط حطّت مؤسسنا في 30 تحت 30."
  },
  {
   "clip": "vo-y2025",
   "wav": "assets/audio/vo/12-y2025.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 1.16,
+  "duration": 1.44,
   "dstStart": 86.3,
   "gainDb": 0,
-  "note": "VO: Twenty twenty-five."
+  "note": "VO: 2025."
  },
  {
   "clip": "vo-aventures",
   "wav": "assets/audio/vo/13-aventures.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.25,
+  "duration": 4.47,
   "dstStart": 87.6,
   "gainDb": 0,
-  "note": "VO: A Ventures invests again — twenty times growth since its first investment."
+  "note": "VO: A Ventures بتستثمر تاني — نمو 20 ضعف من أول استثمار."
  },
  {
   "clip": "vo-payouts",
   "wav": "assets/audio/vo/14-payouts.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.9,
+  "duration": 5.52,
   "dstStart": 109.5,
   "gainDb": 0,
-  "note": "VO: Every bid, every payout, tracked in one place. Over two thousand payouts this year."
+  "note": "VO: كل مزايدة وكل دفعة في مكان واحد. فوق 2000 دفعة السنة دي."
  },
  {
   "clip": "vo-new-website",
   "wav": "assets/audio/vo/15-new-website.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.9,
+  "duration": 3.87,
   "dstStart": 120.7,
   "gainDb": 0,
-  "note": "VO: The new website goes live. Everyone in one room."
+  "note": "VO: الموقع الجديد اشتغل. والكل في أوضة واحدة."
  },
  {
   "clip": "vo-inspection",
   "wav": "assets/audio/vo/16-inspection.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.43,
+  "duration": 3.68,
   "dstStart": 124.9,
   "gainDb": 0,
-  "note": "VO: The first inspection. A buyer checks the lot before bidding."
+  "note": "VO: أول معاينة. مشتري بيشوف اللوط قبل المزاد."
  },
  {
   "clip": "vo-app-pop",
   "wav": "assets/audio/vo/17-app-pop.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.23,
+  "duration": 4.26,
   "dstStart": 133.0,
   "gainDb": 0,
-  "note": "VO: September twenty twenty-five. MRKOON, in your pocket."
+  "note": "VO: سبتمبر 2025. مركون، في جيبك."
  },
  {
   "clip": "vo-app-highlights",
   "wav": "assets/audio/vo/18-app-highlights.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 6.76,
+  "duration": 7.82,
   "dstStart": 137.7,
   "gainDb": 0,
-  "note": "VO: Browse, bid and pay in seconds. The whole market, from any yard. Live bidding — and an alert the moment you're outbid."
+  "note": "VO: اتفرّج، زايد، وادفع في ثواني. السوق كله في إيدك. مزايدة لايف، وإشعار لو حد زايد عليك."
  },
  {
   "clip": "vo-app-stores",
   "wav": "assets/audio/vo/19-app-stores.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 6.5,
+  "duration": 7.1,
   "dstStart": 145.7,
   "gainDb": 0,
-  "note": "VO: On both stores — the App Store and Google Play, five thousand-plus downloads. One market. Every pocket."
+  "note": "VO: على App Store و Google Play، بأكتر من 5000 تحميل. سوق واحد، في كل جيب."
  },
  {
   "clip": "vo-board-2025",
   "wav": "assets/audio/vo/20-board-2025.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.47,
+  "duration": 5.15,
   "dstStart": 153.2,
   "gainDb": 0,
-  "note": "VO: Fourteen thousand tons found a buyer this year. Twenty-one thousand since launch."
+  "note": "VO: 14 ألف طن لقت مشتري السنة دي. 21 ألف من يوم الإطلاق."
  },
  {
   "clip": "vo-y2026",
   "wav": "assets/audio/vo/21-y2026.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.48,
+  "duration": 3.27,
   "dstStart": 158.9,
   "gainDb": 0,
-  "note": "VO: Twenty twenty-six. The app, and the sellers."
+  "note": "VO: 2026. التطبيق، والبايعين."
  },
  {
   "clip": "vo-highlights-2026",
   "wav": "assets/audio/vo/22-highlights-2026.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 5.16,
+  "duration": 5.37,
   "dstStart": 162.6,
   "gainDb": 0,
-  "note": "VO: Everything moves into the app. Sellers get their own home. And Saudi Arabia goes live."
+  "note": "VO: كل حاجة في التطبيق. البايعين ليهم بيتهم. والسعودية اشتغلت."
  },
  {
   "clip": "vo-new-app",
   "wav": "assets/audio/vo/23-new-app.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.07,
+  "duration": 2.59,
   "dstStart": 168.3,
   "gainDb": 0,
-  "note": "VO: A new design, built around the buyer."
+  "note": "VO: تصميم جديد، متبني حوالين المشتري."
  },
  {
   "clip": "vo-website-2026",
   "wav": "assets/audio/vo/24-website-2026.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.69,
+  "duration": 3.19,
   "dstStart": 171.2,
   "gainDb": 0,
-  "note": "VO: The website, rebuilt with it — open to everyone."
+  "note": "VO: والموقع اتبنى من جديد معاه — مفتوح للكل."
  },
  {
   "clip": "vo-big-move",
   "wav": "assets/audio/vo/25-big-move.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 9.04,
+  "duration": 9.71,
   "dstStart": 174.9,
   "gainDb": 0,
-  "note": "VO: September twenty twenty-six. The app becomes the market. Every buyer, one app. Every bid, every alert, every payout — in the app, from your mobile."
+  "note": "VO: سبتمبر 2026. التطبيق بقى هو السوق. كل المشترين في تطبيق واحد. كل مزايدة وإشعار ودفعة — من موبايلك."
  },
  {
   "clip": "vo-expo",
   "wav": "assets/audio/vo/26-expo.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 5.43,
+  "duration": 6.42,
   "dstStart": 185.1,
   "gainDb": 0,
-  "note": "VO: Egypt: over six thousand five hundred companies in the network. Egypt Infrastructure Expo."
+  "note": "VO: مصر: أكتر من 6500 شركة في الشبكة. معرض مصر للبنية التحتية."
  },
  {
   "clip": "vo-people",
   "wav": "assets/audio/vo/27-people.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.53,
+  "duration": 5.85,
   "dstStart": 192.1,
   "gainDb": 0,
-  "note": "VO: The people behind it: partners, mentors, investors — and a team of thirty-five."
+  "note": "VO: الناس اللي وراه: شركاء، ومرشدين، ومستثمرين — وفريق من 35 واحد."
  },
  {
   "clip": "vo-ksa",
   "wav": "assets/audio/vo/28-ksa.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 5.39,
+  "duration": 6.31,
   "dstStart": 200.9,
   "gainDb": 0,
-  "note": "VO: Saudi Arabia, live since early twenty twenty-six: fifteen hundred buyers in the first year."
+  "note": "VO: السعودية، شغالة من أول 2026: 1500 مشتري في أول سنة."
  },
  {
   "clip": "vo-live-auction",
   "wav": "assets/audio/vo/29-live-auction.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 6.62,
+  "duration": 7.22,
   "dstStart": 216.9,
   "gainDb": 0,
-  "note": "VO: A live auction, in its final thirty seconds. Every bid in the last minute adds time — so nobody can snipe it."
+  "note": "VO: مزاد لايف، في آخر 30 ثانية. كل مزايدة في آخر دقيقة بتزوّد وقت — فمحدش يقدر يخطفه."
  },
  {
   "clip": "vo-seller-portal",
   "wav": "assets/audio/vo/30-seller-portal.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 7.66,
+  "duration": 9.19,
   "dstStart": 224.9,
   "gainDb": 0,
-  "note": "VO: February twenty twenty-six: the Seller Portal. The seller's own desk — every lot, every auction, every payout, in one place."
+  "note": "VO: فبراير 2026: بوابة البايع. مكتب البايع الخاص بيه — كل لوط، كل مزاد، كل دفعة، في مكان واحد."
  },
  {
   "clip": "vo-greenshift",
   "wav": "assets/audio/vo/31-greenshift.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.89,
+  "duration": 5.6,
   "dstStart": 242.3,
   "gainDb": 0,
-  "note": "VO: Green Shift Summit, Cairo. Twelve green scale-ups graduate; MRKOON is one of them."
+  "note": "VO: قمة GreenShift، القاهرة. 12 شركة خضراء اتخرجت، ومركون منهم."
  },
  {
   "clip": "vo-home",
   "wav": "assets/audio/vo/32-home.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 0.53,
+  "duration": 0.69,
   "dstStart": 248.0,
   "gainDb": 0,
-  "note": "VO: Home."
+  "note": "VO: البيت."
  },
  {
   "clip": "vo-board-2026",
   "wav": "assets/audio/vo/33-board-2026.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 6.41,
+  "duration": 7.14,
   "dstStart": 250.3,
   "gainDb": 0,
-  "note": "VO: Twenty thousand tons this year. Thirty-five companies selling, up from fifteen. And now, two countries."
+  "note": "VO: 20 ألف طن السنة دي. 35 شركة بتبيع بدل 15. ودلوقتي دولتين."
  },
  {
   "clip": "vo-totals-tons",
   "wav": "assets/audio/vo/34-totals-tons.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.26,
+  "duration": 6.27,
   "dstStart": 258.5,
   "gainDb": 0,
-  "note": "VO: Three years in: more than forty-three thousand tons of scrap found a new life."
+  "note": "VO: بعد تلات سنين: أكتر من 43 ألف طن خردة لقت حياة جديدة."
  },
  {
   "clip": "vo-totals-cars",
   "wav": "assets/audio/vo/35-totals-cars.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.66,
+  "duration": 6.08,
   "dstStart": 267.3,
   "gainDb": 0,
-  "note": "VO: That is roughly five and a half thousand cars off the road, for a year."
+  "note": "VO: يعني تقريباً 5500 عربية اتشالت من الشارع، لمدة سنة."
  },
  {
   "clip": "vo-y2027",
   "wav": "assets/audio/vo/36-y2027.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 1.18,
+  "duration": 1.89,
   "dstStart": 275.5,
   "gainDb": 0,
-  "note": "VO: Twenty twenty-seven."
+  "note": "VO: 2027."
  },
  {
   "clip": "vo-first-step",
   "wav": "assets/audio/vo/37-first-step.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.24,
+  "duration": 3.79,
   "dstStart": 279.3,
   "gainDb": 0,
-  "note": "VO: Everyone knows MRKOON as an auction. That was step one."
+  "note": "VO: الكل يعرف مركون كمزاد. دي كانت أول خطوة."
  },
  {
   "clip": "vo-one-button",
   "wav": "assets/audio/vo/38-one-button.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 6.63,
+  "duration": 7.24,
   "dstStart": 291.7,
   "gainDb": 0,
-  "note": "VO: Every seller runs the whole scrap flow, AI in every step. One button starts it; the system does the rest."
+  "note": "VO: كل بايع بيدير دورة الخردة كلها، والذكاء الاصطناعي في كل خطوة. زرار واحد، والسيستم يكمّل."
  },
  {
   "clip": "vo-cycle-1",
   "wav": "assets/audio/vo/39-cycle-1.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.17,
+  "duration": 2.55,
   "dstStart": 300.5,
   "gainDb": 0,
-  "note": "VO: From the first photo, to the last payout."
+  "note": "VO: من أول صورة، لآخر دفعة."
  },
  {
   "clip": "vo-cycle-2",
   "wav": "assets/audio/vo/40-cycle-2.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.19,
+  "duration": 2.79,
   "dstStart": 303.6,
   "gainDb": 0,
-  "note": "VO: List. Price. Inspect. Call. Bid."
+  "note": "VO: اعرض، سعّر، عاين، اتصل، زايد."
  },
  {
   "clip": "vo-cycle-3",
   "wav": "assets/audio/vo/41-cycle-3.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.4,
+  "duration": 3.01,
   "dstStart": 306.6,
   "gainDb": 0,
-  "note": "VO: Notify. Track. Weigh. Pay. Report."
+  "note": "VO: بلّغ، تابع، وزن، ادفع، وطلّع تقرير."
  },
  {
   "clip": "vo-cycle-4",
   "wav": "assets/audio/vo/42-cycle-4.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 1.91,
+  "duration": 3.17,
   "dstStart": 309.8,
   "gainDb": 0,
-  "note": "VO: The full cycle. One platform."
+  "note": "VO: الدورة كاملة. منصة واحدة."
  },
  {
   "clip": "vo-new-shape",
   "wav": "assets/audio/vo/43-new-shape.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.14,
+  "duration": 2.99,
   "dstStart": 313.5,
   "gainDb": 0,
-  "note": "VO: New year, new shape: a full business."
+  "note": "VO: سنة جديدة، شكل جديد: بيزنس متكامل."
  },
  {
   "clip": "vo-digitized",
   "wav": "assets/audio/vo/44-digitized.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.1,
+  "duration": 4.65,
   "dstStart": 316.9,
   "gainDb": 0,
-  "note": "VO: From the warehouse gate to the recycler's scale. Every ton, digitised."
+  "note": "VO: من باب المخزن لميزان المدوّر. كل طن، ديجيتال."
  },
  {
   "clip": "vo-recap-2024",
   "wav": "assets/audio/vo/45-recap-2024.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 3.01,
+  "duration": 3.27,
   "dstStart": 322.1,
   "gainDb": 0,
-  "note": "VO: Twenty twenty-four: an online auction intermediary."
+  "note": "VO: 2024: وسيط مزادات أونلاين."
  },
  {
   "clip": "vo-recap-2027",
   "wav": "assets/audio/vo/46-recap-2027.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 4.6,
+  "duration": 4.69,
   "dstStart": 325.6,
   "gainDb": 0,
-  "note": "VO: Now: a full scrap-management ERP — ambitious, and already being built."
+  "note": "VO: ودلوقتي: ERP متكامل لإدارة الخردة — طموح، وبيتبني فعلاً."
  },
  {
   "clip": "vo-today",
   "wav": "assets/audio/vo/47-today.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 6.15,
+  "duration": 6.75,
   "dstStart": 331.0,
   "gainDb": 0,
-  "note": "VO: Today: a new website for companies and traders. Egypt and Saudi Arabia, in Arabic and English."
+  "note": "VO: النهارده: موقع جديد للشركات والتجار. مصر والسعودية، بالعربي والإنجليزي."
  },
  {
   "clip": "vo-url",
   "wav": "assets/audio/vo/48-url.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 1.29,
+  "duration": 1.54,
   "dstStart": 338.5,
   "gainDb": 0,
   "note": "VO: mrkoonapp.com"
@@ -646,11 +646,11 @@
  {
   "clip": "vo-close",
   "wav": "assets/audio/vo/49-close.wav",
-  "src": "voiceover.json (TTS narrator)",
+  "src": "voiceover.json (ar-EG-SalmaNeural)",
   "srcStart": 0,
-  "duration": 2.44,
+  "duration": 5.2,
   "dstStart": 347.3,
   "gainDb": 0,
-  "note": "VO: MRKOON. Digitising scrap, end to end."
+  "note": "VO: مركون. بنحوّل الخردة ديجيتال، من الأول للآخر."
  }
 ]

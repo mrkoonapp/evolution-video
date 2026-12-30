@@ -1,311 +1,308 @@
 {
- "voice": "af_heart",
- "notes": "Narrator lines. t = absolute start (s), end = latest allowed end (s); the builder speeds a line up (max 1.25x) if it does not fit. 'say' overrides the spoken text for pronunciation. Windows avoid every on-camera speech clip.",
+ "voice": "ar-EG-SalmaNeural",
+ "engine": "edge-tts",
+ "gainDb": 0,
+ "notes": "Arabic (Egyptian) narrator. t = start (s), end = latest allowed end (s); the builder raises the speaking rate (max +35%) only when a line does not fit. say = pronunciation override.",
  "lines": [
   {
    "id": "open-problem",
    "t": 1.0,
    "end": 14.6,
-   "text": "Scrap piles up for months. Ten million tons, sitting still. Nobody knows the real price — the same lot can sell for six times more. Deals go through middlemen. And who do you trust with the cash?"
+   "text": "الخردة بتتكوّم شهور. 10 مليون طن واقفة. محدش عارف السعر الحقيقي، ونفس اللوط ممكن يتباع بست أضعاف. وسطاء في كل صفقة… وتأمن مين على الفلوس؟"
   },
   {
    "id": "open-mark",
    "t": 15.3,
    "end": 17.2,
-   "text": "This is MRKOON.",
-   "say": "This is [Markoon](/mɑɹkˈun/)."
+   "text": "ده مركون."
   },
   {
    "id": "open-shark",
    "t": 17.7,
    "end": 21.6,
-   "text": "We started on Shark Tank Egypt, February twenty twenty-four."
+   "text": "بدأنا من شارك تانك مصر، في فبراير 2024."
   },
   {
    "id": "open-deal",
    "t": 23.0,
    "end": 27.2,
-   "text": "Five sharks. One handshake. And a deal."
+   "text": "خمسة شاركس. سلامة إيد واحدة. وصفقة."
   },
   {
    "id": "then",
    "t": 28.2,
    "end": 33.0,
-   "text": "In twenty twenty-four, MRKOON was an online auction for scrap and surplus.",
-   "say": "In twenty twenty-four, [Markoon](/mɑɹkˈun/) was an online auction for scrap and surplus."
+   "text": "في 2024، مركون كان وسيط مزادات أونلاين للخردة."
   },
   {
    "id": "now",
    "t": 33.2,
    "end": 37.5,
-   "text": "Today: a full scrap-management ERP, for every seller and buyer.",
-   "say": "Today: a full scrap-management E R P, for every seller and buyer."
+   "text": "النهارده، نظام ERP متكامل لإدارة الخردة، لكل بايع ومشتري.",
+   "say": "النهارده، نظام إي آر بي متكامل لإدارة الخردة، لكل بايع ومشتري."
   },
   {
    "id": "y2024",
    "t": 37.7,
    "end": 39.4,
-   "text": "Twenty twenty-four."
+   "text": "2024."
   },
   {
    "id": "first-auction",
    "t": 64.2,
    "end": 70.4,
-   "text": "Our first auction. Laptops, one phone, everyone around a table — waiting for the last second."
+   "text": "أول مزاد. لابتوبات وموبايل واحد، والكل حوالين ترابيزة، مستنيين آخر ثانية."
   },
   {
    "id": "first-website",
    "t": 70.7,
    "end": 75.5,
-   "text": "Our first website, and our first auctions. Built from zero, live within months."
+   "text": "أول موقع، وأول مزادات. من الصفر، واشتغل في شهور."
   },
   {
    "id": "board-2024",
    "t": 75.8,
    "end": 82.1,
-   "text": "By year end: over three thousand buyers, eight hundred fifty sellers, two hundred forty auctions."
+   "text": "آخر السنة: فوق 3000 مشتري، 850 بايع، و240 مزاد."
   },
   {
    "id": "forbes",
    "t": 82.3,
    "end": 86.1,
-   "text": "Forbes Middle East put our founder on its thirty under thirty."
+   "text": "وفوربس الشرق الأوسط حطّت مؤسسنا في 30 تحت 30."
   },
   {
    "id": "y2025",
    "t": 86.3,
-   "end": 87.5,
-   "text": "Twenty twenty-five."
+   "end": 87.6,
+   "text": "2025."
   },
   {
    "id": "aventures",
    "t": 87.6,
    "end": 92.1,
-   "text": "A Ventures invests again — twenty times growth since its first investment.",
-   "say": "Ay Ventures invests again — twenty times growth since its first investment."
+   "text": "A Ventures بتستثمر تاني — نمو 20 ضعف من أول استثمار.",
+   "say": "إيه فينتشرز بتستثمر تاني — نمو 20 ضعف من أول استثمار."
   },
   {
    "id": "payouts",
    "t": 109.5,
    "end": 115.1,
-   "text": "Every bid, every payout, tracked in one place. Over two thousand payouts this year."
+   "text": "كل مزايدة وكل دفعة في مكان واحد. فوق 2000 دفعة السنة دي."
   },
   {
    "id": "new-website",
    "t": 120.7,
    "end": 124.6,
-   "text": "The new website goes live. Everyone in one room."
+   "text": "الموقع الجديد اشتغل. والكل في أوضة واحدة."
   },
   {
    "id": "inspection",
    "t": 124.9,
    "end": 128.6,
-   "text": "The first inspection. A buyer checks the lot before bidding."
+   "text": "أول معاينة. مشتري بيشوف اللوط قبل المزاد."
   },
   {
    "id": "app-pop",
    "t": 133.0,
    "end": 137.3,
-   "text": "September twenty twenty-five. MRKOON, in your pocket.",
-   "say": "September twenty twenty-five. [Markoon](/mɑɹkˈun/), in your pocket."
+   "text": "سبتمبر 2025. مركون، في جيبك."
   },
   {
    "id": "app-highlights",
    "t": 137.7,
    "end": 145.2,
-   "text": "Browse, bid and pay in seconds. The whole market, from any yard. Live bidding — and an alert the moment you're outbid."
+   "text": "اتفرّج، زايد، وادفع في ثواني. السوق كله في إيدك. مزايدة لايف، وإشعار لو حد زايد عليك."
   },
   {
    "id": "app-stores",
    "t": 145.7,
    "end": 152.9,
-   "text": "On both stores — the App Store and Google Play, five thousand-plus downloads. One market. Every pocket."
+   "text": "على App Store و Google Play، بأكتر من 5000 تحميل. سوق واحد، في كل جيب.",
+   "say": "على آب ستور وجوجل بلاي، بأكتر من 5000 تحميل. سوق واحد، في كل جيب."
   },
   {
    "id": "board-2025",
    "t": 153.2,
    "end": 158.4,
-   "text": "Fourteen thousand tons found a buyer this year. Twenty-one thousand since launch."
+   "text": "14 ألف طن لقت مشتري السنة دي. 21 ألف من يوم الإطلاق."
   },
   {
    "id": "y2026",
    "t": 158.9,
    "end": 162.2,
-   "text": "Twenty twenty-six. The app, and the sellers."
+   "text": "2026. التطبيق، والبايعين."
   },
   {
    "id": "highlights-2026",
    "t": 162.6,
    "end": 168.0,
-   "text": "Everything moves into the app. Sellers get their own home. And Saudi Arabia goes live."
+   "text": "كل حاجة في التطبيق. البايعين ليهم بيتهم. والسعودية اشتغلت."
   },
   {
    "id": "new-app",
    "t": 168.3,
    "end": 170.9,
-   "text": "A new design, built around the buyer."
+   "text": "تصميم جديد، متبني حوالين المشتري."
   },
   {
    "id": "website-2026",
    "t": 171.2,
    "end": 174.4,
-   "text": "The website, rebuilt with it — open to everyone."
+   "text": "والموقع اتبنى من جديد معاه — مفتوح للكل."
   },
   {
    "id": "big-move",
    "t": 174.9,
    "end": 184.3,
-   "text": "September twenty twenty-six. The app becomes the market. Every buyer, one app. Every bid, every alert, every payout — in the app, from your mobile."
+   "text": "سبتمبر 2026. التطبيق بقى هو السوق. كل المشترين في تطبيق واحد. كل مزايدة وإشعار ودفعة — من موبايلك."
   },
   {
    "id": "expo",
    "t": 185.1,
    "end": 191.6,
-   "text": "Egypt: over six thousand five hundred companies in the network. Egypt Infrastructure Expo."
+   "text": "مصر: أكتر من 6500 شركة في الشبكة. معرض مصر للبنية التحتية."
   },
   {
    "id": "people",
    "t": 192.1,
    "end": 198.0,
-   "text": "The people behind it: partners, mentors, investors — and a team of thirty-five."
+   "text": "الناس اللي وراه: شركاء، ومرشدين، ومستثمرين — وفريق من 35 واحد."
   },
   {
    "id": "ksa",
    "t": 200.9,
    "end": 207.3,
-   "text": "Saudi Arabia, live since early twenty twenty-six: fifteen hundred buyers in the first year."
+   "text": "السعودية، شغالة من أول 2026: 1500 مشتري في أول سنة."
   },
   {
    "id": "live-auction",
    "t": 216.9,
    "end": 224.2,
-   "text": "A live auction, in its final thirty seconds. Every bid in the last minute adds time — so nobody can snipe it."
+   "text": "مزاد لايف، في آخر 30 ثانية. كل مزايدة في آخر دقيقة بتزوّد وقت — فمحدش يقدر يخطفه."
   },
   {
    "id": "seller-portal",
    "t": 224.9,
    "end": 234.2,
-   "text": "February twenty twenty-six: the Seller Portal. The seller's own desk — every lot, every auction, every payout, in one place."
+   "text": "فبراير 2026: بوابة البايع. مكتب البايع الخاص بيه — كل لوط، كل مزاد، كل دفعة، في مكان واحد."
   },
   {
    "id": "greenshift",
    "t": 242.3,
    "end": 247.6,
-   "text": "Green Shift Summit, Cairo. Twelve green scale-ups graduate; MRKOON is one of them.",
-   "say": "GreenShift Summit, Cairo. Twelve green scale-ups graduate; [Markoon](/mɑɹkˈun/) is one of them."
+   "text": "قمة GreenShift، القاهرة. 12 شركة خضراء اتخرجت، ومركون منهم.",
+   "say": "قمة جرين شيفت، القاهرة. 12 شركة خضراء اتخرجت، ومركون منهم."
   },
   {
    "id": "home",
    "t": 248.0,
    "end": 249.6,
-   "text": "Home."
+   "text": "البيت."
   },
   {
    "id": "board-2026",
    "t": 250.3,
    "end": 257.5,
-   "text": "Twenty thousand tons this year. Thirty-five companies selling, up from fifteen. And now, two countries."
+   "text": "20 ألف طن السنة دي. 35 شركة بتبيع بدل 15. ودلوقتي دولتين."
   },
   {
    "id": "totals-tons",
    "t": 258.5,
    "end": 266.2,
-   "text": "Three years in: more than forty-three thousand tons of scrap found a new life."
+   "text": "بعد تلات سنين: أكتر من 43 ألف طن خردة لقت حياة جديدة."
   },
   {
    "id": "totals-cars",
    "t": 267.3,
    "end": 274.6,
-   "text": "That is roughly five and a half thousand cars off the road, for a year."
+   "text": "يعني تقريباً 5500 عربية اتشالت من الشارع، لمدة سنة."
   },
   {
    "id": "y2027",
    "t": 275.5,
    "end": 277.5,
-   "text": "Twenty twenty-seven."
+   "text": "2027."
   },
   {
    "id": "first-step",
    "t": 279.3,
    "end": 283.1,
-   "text": "Everyone knows MRKOON as an auction. That was step one.",
-   "say": "Everyone knows [Markoon](/mɑɹkˈun/) as an auction. That was step one."
+   "text": "الكل يعرف مركون كمزاد. دي كانت أول خطوة."
   },
   {
    "id": "one-button",
    "t": 291.7,
    "end": 299.0,
-   "text": "Every seller runs the whole scrap flow, AI in every step. One button starts it; the system does the rest."
+   "text": "كل بايع بيدير دورة الخردة كلها، والذكاء الاصطناعي في كل خطوة. زرار واحد، والسيستم يكمّل."
   },
   {
    "id": "cycle-1",
    "t": 300.5,
    "end": 303.3,
-   "text": "From the first photo, to the last payout."
+   "text": "من أول صورة، لآخر دفعة."
   },
   {
    "id": "cycle-2",
    "t": 303.6,
    "end": 306.3,
-   "text": "List. Price. Inspect. Call. Bid."
+   "text": "اعرض، سعّر، عاين، اتصل، زايد."
   },
   {
    "id": "cycle-3",
    "t": 306.6,
    "end": 309.6,
-   "text": "Notify. Track. Weigh. Pay. Report."
+   "text": "بلّغ، تابع، وزن، ادفع، وطلّع تقرير."
   },
   {
    "id": "cycle-4",
    "t": 309.8,
    "end": 313.0,
-   "text": "The full cycle. One platform."
+   "text": "الدورة كاملة. منصة واحدة."
   },
   {
    "id": "new-shape",
    "t": 313.5,
    "end": 316.4,
-   "text": "New year, new shape: a full business."
+   "text": "سنة جديدة، شكل جديد: بيزنس متكامل."
   },
   {
    "id": "digitized",
    "t": 316.9,
    "end": 321.6,
-   "text": "From the warehouse gate to the recycler's scale. Every ton, digitised.",
-   "say": "From the warehouse gate to the recycler's scale. Every ton, digitized."
+   "text": "من باب المخزن لميزان المدوّر. كل طن، ديجيتال."
   },
   {
    "id": "recap-2024",
    "t": 322.1,
    "end": 325.4,
-   "text": "Twenty twenty-four: an online auction intermediary."
+   "text": "2024: وسيط مزادات أونلاين."
   },
   {
    "id": "recap-2027",
    "t": 325.6,
    "end": 330.2,
-   "text": "Now: a full scrap-management ERP — ambitious, and already being built.",
-   "say": "Now: a full scrap-management E R P — ambitious, and already being built."
+   "text": "ودلوقتي: ERP متكامل لإدارة الخردة — طموح، وبيتبني فعلاً.",
+   "say": "ودلوقتي: إي آر بي متكامل لإدارة الخردة — طموح، وبيتبني فعلاً."
   },
   {
    "id": "today",
    "t": 331.0,
    "end": 337.8,
-   "text": "Today: a new website for companies and traders. Egypt and Saudi Arabia, in Arabic and English."
+   "text": "النهارده: موقع جديد للشركات والتجار. مصر والسعودية، بالعربي والإنجليزي."
   },
   {
    "id": "url",
    "t": 338.5,
    "end": 341.8,
    "text": "mrkoonapp.com",
-   "say": "[Markoon](/mɑɹkˈun/) app dot com."
+   "say": "مركون آب دوت كوم."
   },
   {
    "id": "close",
    "t": 347.3,
    "end": 352.6,
-   "text": "MRKOON. Digitising scrap, end to end.",
-   "say": "[Markoon](/mɑɹkˈun/). Digitising scrap, end to end."
+   "text": "مركون. بنحوّل الخردة ديجيتال، من الأول للآخر."
   }
  ]
 }

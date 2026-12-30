@@ -1,248 +1,248 @@
 1
-00:00:01,000 --> 00:00:12,770
-Scrap piles up for months. Ten million tons, sitting still. Nobody knows the real price — the same lot can sell for six times more. Deals go through middlemen. And who do you trust with the cash?
+00:00:01,000 --> 00:00:14,470
+الخردة بتتكوّم شهور. 10 مليون طن واقفة. محدش عارف السعر الحقيقي، ونفس اللوط ممكن يتباع بست أضعاف. وسطاء في كل صفقة… وتأمن مين على الفلوس؟
 
 2
-00:00:15,300 --> 00:00:16,290
-This is MRKOON.
+00:00:15,300 --> 00:00:16,340
+ده مركون.
 
 3
-00:00:17,700 --> 00:00:21,080
-We started on Shark Tank Egypt, February twenty twenty-four.
+00:00:17,700 --> 00:00:21,590
+بدأنا من شارك تانك مصر، في فبراير 2024.
 
 4
-00:00:23,000 --> 00:00:25,300
-Five sharks. One handshake. And a deal.
+00:00:23,000 --> 00:00:27,170
+خمسة شاركس. سلامة إيد واحدة. وصفقة.
 
 5
-00:00:28,200 --> 00:00:32,550
-In twenty twenty-four, MRKOON was an online auction for scrap and surplus.
+00:00:28,200 --> 00:00:32,960
+في 2024، مركون كان وسيط مزادات أونلاين للخردة.
 
 6
-00:00:33,200 --> 00:00:37,280
-Today: a full scrap-management ERP, for every seller and buyer.
+00:00:33,200 --> 00:00:37,850
+النهارده، نظام ERP متكامل لإدارة الخردة، لكل بايع ومشتري.
 
 7
-00:00:37,700 --> 00:00:38,780
-Twenty twenty-four.
+00:00:37,700 --> 00:00:39,400
+2024.
 
 8
 00:00:39,900 --> 00:00:43,100
-[Founder, office 2024] “That’s what proves the company will make it…”
+[المؤسس، المكتب 2024] ده عامل مهم جداً بيأكد على نجاح الشركة…
 
 9
 00:00:43,100 --> 00:00:47,500
-[Founder, office 2024] “…everything is moving, and it will only get better.”
+[المؤسس، المكتب 2024] كل حاجة ماشية، وإن شاء الله تبقى أحسن كمان
 
 10
 00:00:52,500 --> 00:00:56,300
-[A Ventures, on stage] “You wake up every day because you love working at MRKOON.”
+[A Ventures، على المسرح] إن انت كل يوم بتصحى علشان انت بتحب تشتغل في مركون
 
 11
 00:01:00,900 --> 00:01:03,900
-[Team, first auction] “That’s it… seconds left!”
+[الفريق، أول مزاد] خلاص بقى… خلاص… ثواني!
 
 12
-00:01:04,200 --> 00:01:09,960
-Our first auction. Laptops, one phone, everyone around a table — waiting for the last second.
+00:01:04,200 --> 00:01:10,340
+أول مزاد. لابتوبات وموبايل واحد، والكل حوالين ترابيزة، مستنيين آخر ثانية.
 
 13
-00:01:10,700 --> 00:01:15,310
-Our first website, and our first auctions. Built from zero, live within months.
+00:01:10,700 --> 00:01:15,480
+أول موقع، وأول مزادات. من الصفر، واشتغل في شهور.
 
 14
-00:01:15,800 --> 00:01:21,630
-By year end: over three thousand buyers, eight hundred fifty sellers, two hundred forty auctions.
+00:01:15,800 --> 00:01:22,030
+آخر السنة: فوق 3000 مشتري، 850 بايع، و240 مزاد.
 
 15
-00:01:22,300 --> 00:01:25,650
-Forbes Middle East put our founder on its thirty under thirty.
+00:01:22,300 --> 00:01:26,060
+وفوربس الشرق الأوسط حطّت مؤسسنا في 30 تحت 30.
 
 16
-00:01:26,300 --> 00:01:27,460
-Twenty twenty-five.
+00:01:26,300 --> 00:01:27,740
+2025.
 
 17
-00:01:27,600 --> 00:01:31,850
-A Ventures invests again — twenty times growth since its first investment.
+00:01:27,600 --> 00:01:32,070
+A Ventures بتستثمر تاني — نمو 20 ضعف من أول استثمار.
 
 18
 00:01:32,400 --> 00:01:40,100
-[Ahmed, co-founder] “Half an hour was a turning point for a whole business that rose from zero in eighteen months.”
+[أحمد، الشريك المؤسس] نص ساعة كانت نقطة فاصلة في بيزنس كامل قام من الصفر في تمنتاشر شهر
 
 19
 00:01:40,500 --> 00:01:45,500
-[Ahmed, co-founder] “Today, eighteen months later, we have more than six thousand scrap traders.”
+[أحمد، الشريك المؤسس] إحنا النهاردة بعد التمنتاشر شهر عندنا أكتر من ست آلاف تاجر خردة
 
 20
 00:01:45,500 --> 00:01:49,000
-[Ahmed, co-founder] “Not just traders: traders, factories that buy and factories that sell.”
+[أحمد، الشريك المؤسس] مش تاجر بس — تاجر ومصانع بتشتري ومصانع بتبيع
 
 21
-00:01:49,500 --> 00:01:54,400
-Every bid, every payout, tracked in one place. Over two thousand payouts this year.
+00:01:49,500 --> 00:01:55,020
+كل مزايدة وكل دفعة في مكان واحد. فوق 2000 دفعة السنة دي.
 
 22
 00:01:55,300 --> 00:01:58,200
-[Team, launch day 2025] “Three… two… one!”
+[الفريق، يوم الإطلاق 2025] تلاتة… اتنين… واحد!
 
 23
-00:02:00,700 --> 00:02:03,600
-The new website goes live. Everyone in one room.
+00:02:00,700 --> 00:02:04,570
+الموقع الجديد اشتغل. والكل في أوضة واحدة.
 
 24
-00:02:04,900 --> 00:02:08,330
-The first inspection. A buyer checks the lot before bidding.
+00:02:04,900 --> 00:02:08,580
+أول معاينة. مشتري بيشوف اللوط قبل المزاد.
 
 25
 00:02:08,700 --> 00:02:12,300
-[Buyer, first inspection] “The first inspection request.”
+[مشتري، أول معاينة] أول طلب معاينة
 
 26
-00:02:13,000 --> 00:02:16,230
-September twenty twenty-five. MRKOON, in your pocket.
+00:02:13,000 --> 00:02:17,260
+سبتمبر 2025. مركون، في جيبك.
 
 27
-00:02:17,700 --> 00:02:24,460
-Browse, bid and pay in seconds. The whole market, from any yard. Live bidding — and an alert the moment you're outbid.
+00:02:17,700 --> 00:02:25,520
+اتفرّج، زايد، وادفع في ثواني. السوق كله في إيدك. مزايدة لايف، وإشعار لو حد زايد عليك.
 
 28
-00:02:25,700 --> 00:02:32,200
-On both stores — the App Store and Google Play, five thousand-plus downloads. One market. Every pocket.
+00:02:25,700 --> 00:02:32,800
+على App Store و Google Play، بأكتر من 5000 تحميل. سوق واحد، في كل جيب.
 
 29
-00:02:33,200 --> 00:02:37,670
-Fourteen thousand tons found a buyer this year. Twenty-one thousand since launch.
+00:02:33,200 --> 00:02:38,350
+14 ألف طن لقت مشتري السنة دي. 21 ألف من يوم الإطلاق.
 
 30
-00:02:38,900 --> 00:02:41,380
-Twenty twenty-six. The app, and the sellers.
+00:02:38,900 --> 00:02:42,170
+2026. التطبيق، والبايعين.
 
 31
-00:02:42,600 --> 00:02:47,760
-Everything moves into the app. Sellers get their own home. And Saudi Arabia goes live.
+00:02:42,600 --> 00:02:47,970
+كل حاجة في التطبيق. البايعين ليهم بيتهم. والسعودية اشتغلت.
 
 32
-00:02:48,300 --> 00:02:50,370
-A new design, built around the buyer.
+00:02:48,300 --> 00:02:50,890
+تصميم جديد، متبني حوالين المشتري.
 
 33
-00:02:51,200 --> 00:02:53,890
-The website, rebuilt with it — open to everyone.
+00:02:51,200 --> 00:02:54,390
+والموقع اتبنى من جديد معاه — مفتوح للكل.
 
 34
-00:02:54,900 --> 00:03:03,940
-September twenty twenty-six. The app becomes the market. Every buyer, one app. Every bid, every alert, every payout — in the app, from your mobile.
+00:02:54,900 --> 00:03:04,610
+سبتمبر 2026. التطبيق بقى هو السوق. كل المشترين في تطبيق واحد. كل مزايدة وإشعار ودفعة — من موبايلك.
 
 35
-00:03:05,100 --> 00:03:10,530
-Egypt: over six thousand five hundred companies in the network. Egypt Infrastructure Expo.
+00:03:05,100 --> 00:03:11,520
+مصر: أكتر من 6500 شركة في الشبكة. معرض مصر للبنية التحتية.
 
 36
-00:03:12,100 --> 00:03:16,630
-The people behind it: partners, mentors, investors — and a team of thirty-five.
+00:03:12,100 --> 00:03:17,950
+الناس اللي وراه: شركاء، ومرشدين، ومستثمرين — وفريق من 35 واحد.
 
 37
-00:03:20,900 --> 00:03:26,290
-Saudi Arabia, live since early twenty twenty-six: fifteen hundred buyers in the first year.
+00:03:20,900 --> 00:03:27,210
+السعودية، شغالة من أول 2026: 1500 مشتري في أول سنة.
 
 38
 00:03:30,800 --> 00:03:36,100
-[Ahmed, Yanbu KSA] “You need the technical and the financial capacity to take part in this auction.”
+[أحمد، ينبع – السعودية] لازم تكون عندك القدرة الفنية والقدرة المادية علشان تقدر تشارك في المزاد ده
 
 39
-00:03:36,900 --> 00:03:43,520
-A live auction, in its final thirty seconds. Every bid in the last minute adds time — so nobody can snipe it.
+00:03:36,900 --> 00:03:44,120
+مزاد لايف، في آخر 30 ثانية. كل مزايدة في آخر دقيقة بتزوّد وقت — فمحدش يقدر يخطفه.
 
 40
-00:03:44,900 --> 00:03:52,560
-February twenty twenty-six: the Seller Portal. The seller's own desk — every lot, every auction, every payout, in one place.
+00:03:44,900 --> 00:03:54,090
+فبراير 2026: بوابة البايع. مكتب البايع الخاص بيه — كل لوط، كل مزاد، كل دفعة، في مكان واحد.
 
 41
 00:03:55,000 --> 00:04:01,700
-[Founder, GreenShift Summit] “Today… more than 6,500 companies.”
+[المؤسس، قمة GreenShift] النهارده… أكتر من ستة آلاف وخمسمية شركة
 
 42
-00:04:02,300 --> 00:04:07,190
-Green Shift Summit, Cairo. Twelve green scale-ups graduate; MRKOON is one of them.
+00:04:02,300 --> 00:04:07,900
+قمة GreenShift، القاهرة. 12 شركة خضراء اتخرجت، ومركون منهم.
 
 43
-00:04:08,000 --> 00:04:08,530
-Home.
+00:04:08,000 --> 00:04:08,690
+البيت.
 
 44
-00:04:10,300 --> 00:04:16,710
-Twenty thousand tons this year. Thirty-five companies selling, up from fifteen. And now, two countries.
+00:04:10,300 --> 00:04:17,440
+20 ألف طن السنة دي. 35 شركة بتبيع بدل 15. ودلوقتي دولتين.
 
 45
-00:04:18,500 --> 00:04:22,760
-Three years in: more than forty-three thousand tons of scrap found a new life.
+00:04:18,500 --> 00:04:24,770
+بعد تلات سنين: أكتر من 43 ألف طن خردة لقت حياة جديدة.
 
 46
-00:04:27,300 --> 00:04:30,960
-That is roughly five and a half thousand cars off the road, for a year.
+00:04:27,300 --> 00:04:33,380
+يعني تقريباً 5500 عربية اتشالت من الشارع، لمدة سنة.
 
 47
-00:04:35,500 --> 00:04:36,680
-Twenty twenty-seven.
+00:04:35,500 --> 00:04:37,390
+2027.
 
 48
-00:04:39,300 --> 00:04:42,540
-Everyone knows MRKOON as an auction. That was step one.
+00:04:39,300 --> 00:04:43,090
+الكل يعرف مركون كمزاد. دي كانت أول خطوة.
 
 49
 00:04:43,200 --> 00:04:48,200
-[Ahmed, Asharqia Chamber] “That’s why we built MRKOON: an end-to-end scrap-management platform.”
+[أحمد، غرفة الشرقية] ومن هنا عملنا مركون — end-to-end سكراب مانجمنت بلاتفورم
 
 50
 00:04:48,200 --> 00:04:51,000
-[Ahmed, Asharqia Chamber] “A full dashboard for the seller — the factory owner.”
+[أحمد، غرفة الشرقية] عندنا فول داشبورد للسيلر، اللي هو صاحب المصنع
 
 51
-00:04:51,700 --> 00:04:58,330
-Every seller runs the whole scrap flow, AI in every step. One button starts it; the system does the rest.
+00:04:51,700 --> 00:04:58,940
+كل بايع بيدير دورة الخردة كلها، والذكاء الاصطناعي في كل خطوة. زرار واحد، والسيستم يكمّل.
 
 52
-00:05:00,500 --> 00:05:02,670
-From the first photo, to the last payout.
+00:05:00,500 --> 00:05:03,050
+من أول صورة، لآخر دفعة.
 
 53
-00:05:03,600 --> 00:05:05,790
-List. Price. Inspect. Call. Bid.
+00:05:03,600 --> 00:05:06,390
+اعرض، سعّر، عاين، اتصل، زايد.
 
 54
-00:05:06,600 --> 00:05:09,000
-Notify. Track. Weigh. Pay. Report.
+00:05:06,600 --> 00:05:09,610
+بلّغ، تابع، وزن، ادفع، وطلّع تقرير.
 
 55
-00:05:09,800 --> 00:05:11,710
-The full cycle. One platform.
+00:05:09,800 --> 00:05:12,970
+الدورة كاملة. منصة واحدة.
 
 56
-00:05:13,500 --> 00:05:15,640
-New year, new shape: a full business.
+00:05:13,500 --> 00:05:16,490
+سنة جديدة، شكل جديد: بيزنس متكامل.
 
 57
-00:05:16,900 --> 00:05:21,000
-From the warehouse gate to the recycler's scale. Every ton, digitised.
+00:05:16,900 --> 00:05:21,550
+من باب المخزن لميزان المدوّر. كل طن، ديجيتال.
 
 58
-00:05:22,100 --> 00:05:25,110
-Twenty twenty-four: an online auction intermediary.
+00:05:22,100 --> 00:05:25,370
+2024: وسيط مزادات أونلاين.
 
 59
-00:05:25,600 --> 00:05:30,200
-Now: a full scrap-management ERP — ambitious, and already being built.
+00:05:25,600 --> 00:05:30,290
+ودلوقتي: ERP متكامل لإدارة الخردة — طموح، وبيتبني فعلاً.
 
 60
-00:05:31,000 --> 00:05:37,150
-Today: a new website for companies and traders. Egypt and Saudi Arabia, in Arabic and English.
+00:05:31,000 --> 00:05:37,750
+النهارده: موقع جديد للشركات والتجار. مصر والسعودية، بالعربي والإنجليزي.
 
 61
-00:05:38,500 --> 00:05:39,790
+00:05:38,500 --> 00:05:40,040
 mrkoonapp.com
 
 62
-00:05:47,300 --> 00:05:49,740
-MRKOON. Digitising scrap, end to end.
+00:05:47,300 --> 00:05:52,500
+مركون. بنحوّل الخردة ديجيتال، من الأول للآخر.
 

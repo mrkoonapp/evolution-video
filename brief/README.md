@@ -215,3 +215,10 @@ Note: the handshake footage carries the broadcaster's burned-in caption bar with
   and the same SRT embedded as a soft (switch-on) English subtitle track in both MP4s.
 - Picture unchanged from rev 4f (no re-render; audio remuxed onto `_silent.mp4`). Previous master kept as `MRKOON_Evolution_2024-2027.rev4f-noVO.mp4`.
 - Voice alternatives available in Kokoro: `am_michael`, `bm_george` (male), `bf_emma`, `af_bella` (female) — change `voice` in voiceover.json and rebuild.
+
+## Revision 5 — Arabic edition, rebuilt in Remotion (2026-12-30)
+
+Decisions (Ahmed): whole film in Egyptian colloquial Arabic, Arabic only (English stays in git history and `video/*.rev4g-en.*`), Western digits, female narrator.
+- HTML edition localised first (`video/scenes.js` + `index.html`, RTL via right-anchored positioning, Tajawal, no letter-spacing) — kept as a fallback.
+- Then rebuilt as a Remotion project (`remotion/`) using the Remotion agent skills; see HANDOFF.md. Output `remotion/out/MRKOON_Evolution_AR.mp4`.
+- Narration script for the client's own recording (AI Studio): `brief/VOICEOVER_AR_SCRIPT.md`. Placeholder narration = edge-tts `ar-EG-SalmaNeural`.

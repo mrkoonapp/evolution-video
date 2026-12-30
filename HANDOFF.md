@@ -65,3 +65,19 @@ Audio-only changes (narration wording, levels) do **not** need a re-render: rebu
 
 ## Working from two machines
 Do not render on two machines into the same folder or push rendered MP4s. Commit source changes (scenes.js, voiceover.json, cues, assets) and let each machine render locally.
+
+## Remotion edition (Arabic) — added 2026-12-30
+
+The film was rebuilt in **Remotion** (React + TypeScript) in `remotion/`, following the official Remotion agent skills
+(https://github.com/remotion-dev/skills): TransitionSeries chapters (clock-wipe / fades), `@remotion/effects` light leaks,
+`@remotion/media` footage with trimmed H.264 clips, `@remotion/google-fonts` Tajawal, word-level Arabic text animation (letters stay joined),
+RTL layout (everything positioned from the right edge). Same beats and timings as the HTML edition; captions and narration in Egyptian Arabic.
+
+- `remotion/src/Film.tsx` — chapter order, transitions, overlays, narrator + sound placement. `src/scenes/*.tsx` — one file per chapter.
+  `src/ui.tsx` — captions, stamps, boards, phones/browsers, clips, light leaks. `src/lib.ts` — ms→frames and easing helpers.
+- Assets: `remotion/public/{clips,img,web-scroll,sfx,vo}`. Clips are cut from the raw footage by `remotion/scripts/build-clips.sh`.
+- **Narration**: put the recorded lines in `remotion/public/vo/` (names `NN-<id>.wav`, see `brief/VOICEOVER_AR_SCRIPT.md`), run `node scripts/vo-sync.mjs`,
+  then render. `src/vo.json` is generated. The current files are a machine placeholder (Microsoft Salma via edge-tts).
+- Preview: `cd remotion && npm run dev` (Remotion Studio). Render: `npx remotion render MrkoonEvolution out/MRKOON_Evolution_AR.mp4` (≈ 30–60 min).
+- Per-frame computed animations (the cold open, the phone grid, the module ring) are programmatic and not editable in Studio; captions, timings and media are.
+- **Licence**: Remotion is free for companies of up to 3 people; MRKOON needs a Company Licence for commercial use — https://www.remotion.dev/docs/license.

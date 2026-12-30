@@ -1,169 +1,169 @@
-# MRKOON — The Evolution, 2024 → 2027
+# مركون — رحلة التطور، 2024 ← 2027
 
-Transcript · narrator voice-over and on-camera speech · 5:55
+النص الكامل · تعليق الراوي وكلام المتحدثين على الكاميرا · 5:55
 
-| Time | Who | Line |
+| الوقت | المتحدث | النص |
 |---|---|---|
-| 00:01.0 | Narrator | Scrap piles up for months. Ten million tons, sitting still. Nobody knows the real price — the same lot can sell for six times more. Deals go through middlemen. And who do you trust with the cash? |
-| 00:15.3 | Narrator | This is MRKOON. |
-| 00:17.7 | Narrator | We started on Shark Tank Egypt, February twenty twenty-four. |
-| 00:23.0 | Narrator | Five sharks. One handshake. And a deal. |
-| 00:28.2 | Narrator | In twenty twenty-four, MRKOON was an online auction for scrap and surplus. |
-| 00:33.2 | Narrator | Today: a full scrap-management ERP, for every seller and buyer. |
-| 00:37.7 | Narrator | Twenty twenty-four. |
-| 00:39.9 | Founder, office 2024 | “That’s what proves the company will make it…” <br>*ده عامل مهم جداً بيأكد على نجاح الشركة…* |
-| 00:43.1 | Founder, office 2024 | “…everything is moving, and it will only get better.” <br>*كل حاجة ماشية، وإن شاء الله تبقى أحسن كمان* |
-| 00:52.5 | A Ventures, on stage | “You wake up every day because you love working at MRKOON.” <br>*إن انت كل يوم بتصحى علشان انت بتحب تشتغل في مركون* |
-| 01:00.9 | Team, first auction | “That’s it… seconds left!” <br>*خلاص بقى… خلاص… ثواني!* |
-| 01:04.2 | Narrator | Our first auction. Laptops, one phone, everyone around a table — waiting for the last second. |
-| 01:10.7 | Narrator | Our first website, and our first auctions. Built from zero, live within months. |
-| 01:15.8 | Narrator | By year end: over three thousand buyers, eight hundred fifty sellers, two hundred forty auctions. |
-| 01:22.3 | Narrator | Forbes Middle East put our founder on its thirty under thirty. |
-| 01:26.3 | Narrator | Twenty twenty-five. |
-| 01:27.6 | Narrator | A Ventures invests again — twenty times growth since its first investment. |
-| 01:32.4 | Ahmed, co-founder | “Half an hour was a turning point for a whole business that rose from zero in eighteen months.” <br>*نص ساعة كانت نقطة فاصلة في بيزنس كامل قام من الصفر في تمنتاشر شهر* |
-| 01:40.5 | Ahmed, co-founder | “Today, eighteen months later, we have more than six thousand scrap traders.” <br>*إحنا النهاردة بعد التمنتاشر شهر عندنا أكتر من ست آلاف تاجر خردة* |
-| 01:45.5 | Ahmed, co-founder | “Not just traders: traders, factories that buy and factories that sell.” <br>*مش تاجر بس — تاجر ومصانع بتشتري ومصانع بتبيع* |
-| 01:49.5 | Narrator | Every bid, every payout, tracked in one place. Over two thousand payouts this year. |
-| 01:55.3 | Team, launch day 2025 | “Three… two… one!” <br>*تلاتة… اتنين… واحد!* |
-| 02:00.7 | Narrator | The new website goes live. Everyone in one room. |
-| 02:04.9 | Narrator | The first inspection. A buyer checks the lot before bidding. |
-| 02:08.7 | Buyer, first inspection | “The first inspection request.” <br>*أول طلب معاينة* |
-| 02:13.0 | Narrator | September twenty twenty-five. MRKOON, in your pocket. |
-| 02:17.7 | Narrator | Browse, bid and pay in seconds. The whole market, from any yard. Live bidding — and an alert the moment you're outbid. |
-| 02:25.7 | Narrator | On both stores — the App Store and Google Play, five thousand-plus downloads. One market. Every pocket. |
-| 02:33.2 | Narrator | Fourteen thousand tons found a buyer this year. Twenty-one thousand since launch. |
-| 02:38.9 | Narrator | Twenty twenty-six. The app, and the sellers. |
-| 02:42.6 | Narrator | Everything moves into the app. Sellers get their own home. And Saudi Arabia goes live. |
-| 02:48.3 | Narrator | A new design, built around the buyer. |
-| 02:51.2 | Narrator | The website, rebuilt with it — open to everyone. |
-| 02:54.9 | Narrator | September twenty twenty-six. The app becomes the market. Every buyer, one app. Every bid, every alert, every payout — in the app, from your mobile. |
-| 03:05.1 | Narrator | Egypt: over six thousand five hundred companies in the network. Egypt Infrastructure Expo. |
-| 03:12.1 | Narrator | The people behind it: partners, mentors, investors — and a team of thirty-five. |
-| 03:20.9 | Narrator | Saudi Arabia, live since early twenty twenty-six: fifteen hundred buyers in the first year. |
-| 03:30.8 | Ahmed, Yanbu KSA | “You need the technical and the financial capacity to take part in this auction.” <br>*لازم تكون عندك القدرة الفنية والقدرة المادية علشان تقدر تشارك في المزاد ده* |
-| 03:36.9 | Narrator | A live auction, in its final thirty seconds. Every bid in the last minute adds time — so nobody can snipe it. |
-| 03:44.9 | Narrator | February twenty twenty-six: the Seller Portal. The seller's own desk — every lot, every auction, every payout, in one place. |
-| 03:55.0 | Founder, GreenShift Summit | “Today… more than 6,500 companies.” <br>*النهارده… أكتر من ستة آلاف وخمسمية شركة* |
-| 04:02.3 | Narrator | Green Shift Summit, Cairo. Twelve green scale-ups graduate; MRKOON is one of them. |
-| 04:08.0 | Narrator | Home. |
-| 04:10.3 | Narrator | Twenty thousand tons this year. Thirty-five companies selling, up from fifteen. And now, two countries. |
-| 04:18.5 | Narrator | Three years in: more than forty-three thousand tons of scrap found a new life. |
-| 04:27.3 | Narrator | That is roughly five and a half thousand cars off the road, for a year. |
-| 04:35.5 | Narrator | Twenty twenty-seven. |
-| 04:39.3 | Narrator | Everyone knows MRKOON as an auction. That was step one. |
-| 04:43.2 | Ahmed, Asharqia Chamber | “That’s why we built MRKOON: an end-to-end scrap-management platform.” <br>*ومن هنا عملنا مركون — end-to-end سكراب مانجمنت بلاتفورم* |
-| 04:48.2 | Ahmed, Asharqia Chamber | “A full dashboard for the seller — the factory owner.” <br>*عندنا فول داشبورد للسيلر، اللي هو صاحب المصنع* |
-| 04:51.7 | Narrator | Every seller runs the whole scrap flow, AI in every step. One button starts it; the system does the rest. |
-| 05:00.5 | Narrator | From the first photo, to the last payout. |
-| 05:03.6 | Narrator | List. Price. Inspect. Call. Bid. |
-| 05:06.6 | Narrator | Notify. Track. Weigh. Pay. Report. |
-| 05:09.8 | Narrator | The full cycle. One platform. |
-| 05:13.5 | Narrator | New year, new shape: a full business. |
-| 05:16.9 | Narrator | From the warehouse gate to the recycler's scale. Every ton, digitised. |
-| 05:22.1 | Narrator | Twenty twenty-four: an online auction intermediary. |
-| 05:25.6 | Narrator | Now: a full scrap-management ERP — ambitious, and already being built. |
-| 05:31.0 | Narrator | Today: a new website for companies and traders. Egypt and Saudi Arabia, in Arabic and English. |
-| 05:38.5 | Narrator | mrkoonapp.com |
-| 05:47.3 | Narrator | MRKOON. Digitising scrap, end to end. |
+| 00:01.0 | الراوي | الخردة بتتكوّم شهور. 10 مليون طن واقفة. محدش عارف السعر الحقيقي، ونفس اللوط ممكن يتباع بست أضعاف. وسطاء في كل صفقة… وتأمن مين على الفلوس؟ |
+| 00:15.3 | الراوي | ده مركون. |
+| 00:17.7 | الراوي | بدأنا من شارك تانك مصر، في فبراير 2024. |
+| 00:23.0 | الراوي | خمسة شاركس. سلامة إيد واحدة. وصفقة. |
+| 00:28.2 | الراوي | في 2024، مركون كان وسيط مزادات أونلاين للخردة. |
+| 00:33.2 | الراوي | النهارده، نظام ERP متكامل لإدارة الخردة، لكل بايع ومشتري. |
+| 00:37.7 | الراوي | 2024. |
+| 00:39.9 | المؤسس، المكتب 2024 | ده عامل مهم جداً بيأكد على نجاح الشركة… |
+| 00:43.1 | المؤسس، المكتب 2024 | كل حاجة ماشية، وإن شاء الله تبقى أحسن كمان |
+| 00:52.5 | A Ventures، على المسرح | إن انت كل يوم بتصحى علشان انت بتحب تشتغل في مركون |
+| 01:00.9 | الفريق، أول مزاد | خلاص بقى… خلاص… ثواني! |
+| 01:04.2 | الراوي | أول مزاد. لابتوبات وموبايل واحد، والكل حوالين ترابيزة، مستنيين آخر ثانية. |
+| 01:10.7 | الراوي | أول موقع، وأول مزادات. من الصفر، واشتغل في شهور. |
+| 01:15.8 | الراوي | آخر السنة: فوق 3000 مشتري، 850 بايع، و240 مزاد. |
+| 01:22.3 | الراوي | وفوربس الشرق الأوسط حطّت مؤسسنا في 30 تحت 30. |
+| 01:26.3 | الراوي | 2025. |
+| 01:27.6 | الراوي | A Ventures بتستثمر تاني — نمو 20 ضعف من أول استثمار. |
+| 01:32.4 | أحمد، الشريك المؤسس | نص ساعة كانت نقطة فاصلة في بيزنس كامل قام من الصفر في تمنتاشر شهر |
+| 01:40.5 | أحمد، الشريك المؤسس | إحنا النهاردة بعد التمنتاشر شهر عندنا أكتر من ست آلاف تاجر خردة |
+| 01:45.5 | أحمد، الشريك المؤسس | مش تاجر بس — تاجر ومصانع بتشتري ومصانع بتبيع |
+| 01:49.5 | الراوي | كل مزايدة وكل دفعة في مكان واحد. فوق 2000 دفعة السنة دي. |
+| 01:55.3 | الفريق، يوم الإطلاق 2025 | تلاتة… اتنين… واحد! |
+| 02:00.7 | الراوي | الموقع الجديد اشتغل. والكل في أوضة واحدة. |
+| 02:04.9 | الراوي | أول معاينة. مشتري بيشوف اللوط قبل المزاد. |
+| 02:08.7 | مشتري، أول معاينة | أول طلب معاينة |
+| 02:13.0 | الراوي | سبتمبر 2025. مركون، في جيبك. |
+| 02:17.7 | الراوي | اتفرّج، زايد، وادفع في ثواني. السوق كله في إيدك. مزايدة لايف، وإشعار لو حد زايد عليك. |
+| 02:25.7 | الراوي | على App Store و Google Play، بأكتر من 5000 تحميل. سوق واحد، في كل جيب. |
+| 02:33.2 | الراوي | 14 ألف طن لقت مشتري السنة دي. 21 ألف من يوم الإطلاق. |
+| 02:38.9 | الراوي | 2026. التطبيق، والبايعين. |
+| 02:42.6 | الراوي | كل حاجة في التطبيق. البايعين ليهم بيتهم. والسعودية اشتغلت. |
+| 02:48.3 | الراوي | تصميم جديد، متبني حوالين المشتري. |
+| 02:51.2 | الراوي | والموقع اتبنى من جديد معاه — مفتوح للكل. |
+| 02:54.9 | الراوي | سبتمبر 2026. التطبيق بقى هو السوق. كل المشترين في تطبيق واحد. كل مزايدة وإشعار ودفعة — من موبايلك. |
+| 03:05.1 | الراوي | مصر: أكتر من 6500 شركة في الشبكة. معرض مصر للبنية التحتية. |
+| 03:12.1 | الراوي | الناس اللي وراه: شركاء، ومرشدين، ومستثمرين — وفريق من 35 واحد. |
+| 03:20.9 | الراوي | السعودية، شغالة من أول 2026: 1500 مشتري في أول سنة. |
+| 03:30.8 | أحمد، ينبع – السعودية | لازم تكون عندك القدرة الفنية والقدرة المادية علشان تقدر تشارك في المزاد ده |
+| 03:36.9 | الراوي | مزاد لايف، في آخر 30 ثانية. كل مزايدة في آخر دقيقة بتزوّد وقت — فمحدش يقدر يخطفه. |
+| 03:44.9 | الراوي | فبراير 2026: بوابة البايع. مكتب البايع الخاص بيه — كل لوط، كل مزاد، كل دفعة، في مكان واحد. |
+| 03:55.0 | المؤسس، قمة GreenShift | النهارده… أكتر من ستة آلاف وخمسمية شركة |
+| 04:02.3 | الراوي | قمة GreenShift، القاهرة. 12 شركة خضراء اتخرجت، ومركون منهم. |
+| 04:08.0 | الراوي | البيت. |
+| 04:10.3 | الراوي | 20 ألف طن السنة دي. 35 شركة بتبيع بدل 15. ودلوقتي دولتين. |
+| 04:18.5 | الراوي | بعد تلات سنين: أكتر من 43 ألف طن خردة لقت حياة جديدة. |
+| 04:27.3 | الراوي | يعني تقريباً 5500 عربية اتشالت من الشارع، لمدة سنة. |
+| 04:35.5 | الراوي | 2027. |
+| 04:39.3 | الراوي | الكل يعرف مركون كمزاد. دي كانت أول خطوة. |
+| 04:43.2 | أحمد، غرفة الشرقية | ومن هنا عملنا مركون — end-to-end سكراب مانجمنت بلاتفورم |
+| 04:48.2 | أحمد، غرفة الشرقية | عندنا فول داشبورد للسيلر، اللي هو صاحب المصنع |
+| 04:51.7 | الراوي | كل بايع بيدير دورة الخردة كلها، والذكاء الاصطناعي في كل خطوة. زرار واحد، والسيستم يكمّل. |
+| 05:00.5 | الراوي | من أول صورة، لآخر دفعة. |
+| 05:03.6 | الراوي | اعرض، سعّر، عاين، اتصل، زايد. |
+| 05:06.6 | الراوي | بلّغ، تابع، وزن، ادفع، وطلّع تقرير. |
+| 05:09.8 | الراوي | الدورة كاملة. منصة واحدة. |
+| 05:13.5 | الراوي | سنة جديدة، شكل جديد: بيزنس متكامل. |
+| 05:16.9 | الراوي | من باب المخزن لميزان المدوّر. كل طن، ديجيتال. |
+| 05:22.1 | الراوي | 2024: وسيط مزادات أونلاين. |
+| 05:25.6 | الراوي | ودلوقتي: ERP متكامل لإدارة الخردة — طموح، وبيتبني فعلاً. |
+| 05:31.0 | الراوي | النهارده: موقع جديد للشركات والتجار. مصر والسعودية، بالعربي والإنجليزي. |
+| 05:38.5 | الراوي | mrkoonapp.com |
+| 05:47.3 | الراوي | مركون. بنحوّل الخردة ديجيتال، من الأول للآخر. |
 
-## Narrator script (plain)
+## نص الراوي
 
-**00:01.0** Scrap piles up for months. Ten million tons, sitting still. Nobody knows the real price — the same lot can sell for six times more. Deals go through middlemen. And who do you trust with the cash?
+**00:01.0** الخردة بتتكوّم شهور. 10 مليون طن واقفة. محدش عارف السعر الحقيقي، ونفس اللوط ممكن يتباع بست أضعاف. وسطاء في كل صفقة… وتأمن مين على الفلوس؟
 
-**00:15.3** This is MRKOON.
+**00:15.3** ده مركون.
 
-**00:17.7** We started on Shark Tank Egypt, February twenty twenty-four.
+**00:17.7** بدأنا من شارك تانك مصر، في فبراير 2024.
 
-**00:23.0** Five sharks. One handshake. And a deal.
+**00:23.0** خمسة شاركس. سلامة إيد واحدة. وصفقة.
 
-**00:28.2** In twenty twenty-four, MRKOON was an online auction for scrap and surplus.
+**00:28.2** في 2024، مركون كان وسيط مزادات أونلاين للخردة.
 
-**00:33.2** Today: a full scrap-management ERP, for every seller and buyer.
+**00:33.2** النهارده، نظام ERP متكامل لإدارة الخردة، لكل بايع ومشتري.
 
-**00:37.7** Twenty twenty-four.
+**00:37.7** 2024.
 
-**01:04.2** Our first auction. Laptops, one phone, everyone around a table — waiting for the last second.
+**01:04.2** أول مزاد. لابتوبات وموبايل واحد، والكل حوالين ترابيزة، مستنيين آخر ثانية.
 
-**01:10.7** Our first website, and our first auctions. Built from zero, live within months.
+**01:10.7** أول موقع، وأول مزادات. من الصفر، واشتغل في شهور.
 
-**01:15.8** By year end: over three thousand buyers, eight hundred fifty sellers, two hundred forty auctions.
+**01:15.8** آخر السنة: فوق 3000 مشتري، 850 بايع، و240 مزاد.
 
-**01:22.3** Forbes Middle East put our founder on its thirty under thirty.
+**01:22.3** وفوربس الشرق الأوسط حطّت مؤسسنا في 30 تحت 30.
 
-**01:26.3** Twenty twenty-five.
+**01:26.3** 2025.
 
-**01:27.6** A Ventures invests again — twenty times growth since its first investment.
+**01:27.6** A Ventures بتستثمر تاني — نمو 20 ضعف من أول استثمار.
 
-**01:49.5** Every bid, every payout, tracked in one place. Over two thousand payouts this year.
+**01:49.5** كل مزايدة وكل دفعة في مكان واحد. فوق 2000 دفعة السنة دي.
 
-**02:00.7** The new website goes live. Everyone in one room.
+**02:00.7** الموقع الجديد اشتغل. والكل في أوضة واحدة.
 
-**02:04.9** The first inspection. A buyer checks the lot before bidding.
+**02:04.9** أول معاينة. مشتري بيشوف اللوط قبل المزاد.
 
-**02:13.0** September twenty twenty-five. MRKOON, in your pocket.
+**02:13.0** سبتمبر 2025. مركون، في جيبك.
 
-**02:17.7** Browse, bid and pay in seconds. The whole market, from any yard. Live bidding — and an alert the moment you're outbid.
+**02:17.7** اتفرّج، زايد، وادفع في ثواني. السوق كله في إيدك. مزايدة لايف، وإشعار لو حد زايد عليك.
 
-**02:25.7** On both stores — the App Store and Google Play, five thousand-plus downloads. One market. Every pocket.
+**02:25.7** على App Store و Google Play، بأكتر من 5000 تحميل. سوق واحد، في كل جيب.
 
-**02:33.2** Fourteen thousand tons found a buyer this year. Twenty-one thousand since launch.
+**02:33.2** 14 ألف طن لقت مشتري السنة دي. 21 ألف من يوم الإطلاق.
 
-**02:38.9** Twenty twenty-six. The app, and the sellers.
+**02:38.9** 2026. التطبيق، والبايعين.
 
-**02:42.6** Everything moves into the app. Sellers get their own home. And Saudi Arabia goes live.
+**02:42.6** كل حاجة في التطبيق. البايعين ليهم بيتهم. والسعودية اشتغلت.
 
-**02:48.3** A new design, built around the buyer.
+**02:48.3** تصميم جديد، متبني حوالين المشتري.
 
-**02:51.2** The website, rebuilt with it — open to everyone.
+**02:51.2** والموقع اتبنى من جديد معاه — مفتوح للكل.
 
-**02:54.9** September twenty twenty-six. The app becomes the market. Every buyer, one app. Every bid, every alert, every payout — in the app, from your mobile.
+**02:54.9** سبتمبر 2026. التطبيق بقى هو السوق. كل المشترين في تطبيق واحد. كل مزايدة وإشعار ودفعة — من موبايلك.
 
-**03:05.1** Egypt: over six thousand five hundred companies in the network. Egypt Infrastructure Expo.
+**03:05.1** مصر: أكتر من 6500 شركة في الشبكة. معرض مصر للبنية التحتية.
 
-**03:12.1** The people behind it: partners, mentors, investors — and a team of thirty-five.
+**03:12.1** الناس اللي وراه: شركاء، ومرشدين، ومستثمرين — وفريق من 35 واحد.
 
-**03:20.9** Saudi Arabia, live since early twenty twenty-six: fifteen hundred buyers in the first year.
+**03:20.9** السعودية، شغالة من أول 2026: 1500 مشتري في أول سنة.
 
-**03:36.9** A live auction, in its final thirty seconds. Every bid in the last minute adds time — so nobody can snipe it.
+**03:36.9** مزاد لايف، في آخر 30 ثانية. كل مزايدة في آخر دقيقة بتزوّد وقت — فمحدش يقدر يخطفه.
 
-**03:44.9** February twenty twenty-six: the Seller Portal. The seller's own desk — every lot, every auction, every payout, in one place.
+**03:44.9** فبراير 2026: بوابة البايع. مكتب البايع الخاص بيه — كل لوط، كل مزاد، كل دفعة، في مكان واحد.
 
-**04:02.3** Green Shift Summit, Cairo. Twelve green scale-ups graduate; MRKOON is one of them.
+**04:02.3** قمة GreenShift، القاهرة. 12 شركة خضراء اتخرجت، ومركون منهم.
 
-**04:08.0** Home.
+**04:08.0** البيت.
 
-**04:10.3** Twenty thousand tons this year. Thirty-five companies selling, up from fifteen. And now, two countries.
+**04:10.3** 20 ألف طن السنة دي. 35 شركة بتبيع بدل 15. ودلوقتي دولتين.
 
-**04:18.5** Three years in: more than forty-three thousand tons of scrap found a new life.
+**04:18.5** بعد تلات سنين: أكتر من 43 ألف طن خردة لقت حياة جديدة.
 
-**04:27.3** That is roughly five and a half thousand cars off the road, for a year.
+**04:27.3** يعني تقريباً 5500 عربية اتشالت من الشارع، لمدة سنة.
 
-**04:35.5** Twenty twenty-seven.
+**04:35.5** 2027.
 
-**04:39.3** Everyone knows MRKOON as an auction. That was step one.
+**04:39.3** الكل يعرف مركون كمزاد. دي كانت أول خطوة.
 
-**04:51.7** Every seller runs the whole scrap flow, AI in every step. One button starts it; the system does the rest.
+**04:51.7** كل بايع بيدير دورة الخردة كلها، والذكاء الاصطناعي في كل خطوة. زرار واحد، والسيستم يكمّل.
 
-**05:00.5** From the first photo, to the last payout.
+**05:00.5** من أول صورة، لآخر دفعة.
 
-**05:03.6** List. Price. Inspect. Call. Bid.
+**05:03.6** اعرض، سعّر، عاين، اتصل، زايد.
 
-**05:06.6** Notify. Track. Weigh. Pay. Report.
+**05:06.6** بلّغ، تابع، وزن، ادفع، وطلّع تقرير.
 
-**05:09.8** The full cycle. One platform.
+**05:09.8** الدورة كاملة. منصة واحدة.
 
-**05:13.5** New year, new shape: a full business.
+**05:13.5** سنة جديدة، شكل جديد: بيزنس متكامل.
 
-**05:16.9** From the warehouse gate to the recycler's scale. Every ton, digitised.
+**05:16.9** من باب المخزن لميزان المدوّر. كل طن، ديجيتال.
 
-**05:22.1** Twenty twenty-four: an online auction intermediary.
+**05:22.1** 2024: وسيط مزادات أونلاين.
 
-**05:25.6** Now: a full scrap-management ERP — ambitious, and already being built.
+**05:25.6** ودلوقتي: ERP متكامل لإدارة الخردة — طموح، وبيتبني فعلاً.
 
-**05:31.0** Today: a new website for companies and traders. Egypt and Saudi Arabia, in Arabic and English.
+**05:31.0** النهارده: موقع جديد للشركات والتجار. مصر والسعودية، بالعربي والإنجليزي.
 
 **05:38.5** mrkoonapp.com
 
-**05:47.3** MRKOON. Digitising scrap, end to end.
+**05:47.3** مركون. بنحوّل الخردة ديجيتال، من الأول للآخر.
 
